@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E8A00380-9E03-4B6F-ACF2-7ED24864AB57}|DerrubaProcessos\\DerrubaProcessos.csproj|c:\\users\\jcleber\\downloads\\derrubaprocessos\\derrubaprocessos\\derrubaprocessos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E8A00380-9E03-4B6F-ACF2-7ED24864AB57}|DerrubaProcessos\\DerrubaProcessos.csproj|solutionrelative:derrubaprocessos\\derrubaprocessos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8A00380-9E03-4B6F-ACF2-7ED24864AB57}|DerrubaProcessos\\DerrubaProcessos.csproj|c:\\users\\jcleber\\downloads\\derrubaprocessos\\derrubaprocessos\\derrubaprocessos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8A00380-9E03-4B6F-ACF2-7ED24864AB57}|DerrubaProcessos\\DerrubaProcessos.csproj|solutionrelative:derrubaprocessos\\derrubaprocessos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DerrubaProcessos.cs",
+              "DocumentMoniker": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\DerrubaProcessos\\DerrubaProcessos.cs",
+              "RelativeDocumentMoniker": "DerrubaProcessos\\DerrubaProcessos.cs",
+              "ToolTip": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\DerrubaProcessos\\DerrubaProcessos.cs",
+              "RelativeToolTip": "DerrubaProcessos\\DerrubaProcessos.cs",
+              "ViewState": "AgIAAAoLAAAAAAAAAAAYwCcLAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T17:23:57.491Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f4fc5ff1-28ef-4b04-ad02-6b298310ccc7}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DerrubaProcessos.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\DerrubaProcessos\\DerrubaProcessos.cs",
+              "RelativeDocumentMoniker": "DerrubaProcessos\\DerrubaProcessos.cs",
+              "ToolTip": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\DerrubaProcessos\\DerrubaProcessos.cs [Projeto]",
+              "RelativeToolTip": "DerrubaProcessos\\DerrubaProcessos.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T13:25:08.961Z",
+              "EditorCaption": " [Projeto]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

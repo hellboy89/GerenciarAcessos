@@ -1,0 +1,2364 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0-windows7.0": {
+      "AeroWizard/2.3.1": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0-windows7.0/AeroWizard.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0-windows7.0/AeroWizard.dll": {
+            "related": ".xml"
+          }
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ],
+        "resource": {
+          "lib/net6.0-windows7.0/de/AeroWizard.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net6.0-windows7.0/es/AeroWizard.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net6.0-windows7.0/fr/AeroWizard.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net6.0-windows7.0/it/AeroWizard.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net6.0-windows7.0/pl/AeroWizard.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net6.0-windows7.0/ru/AeroWizard.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net6.0-windows7.0/zh-CN/AeroWizard.resources.dll": {
+            "locale": "zh-CN"
+          },
+          "lib/net6.0-windows7.0/zh-Hant/AeroWizard.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Cassia/2.0.0.60": {
+        "type": "package",
+        "compile": {
+          "lib/2.0/Cassia.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/2.0/Cassia.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "GroupControls/1.9.0": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0-windows7.0/GroupControls.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0-windows7.0/GroupControls.dll": {
+            "related": ".xml"
+          }
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      },
+      "Microsoft.NET.ILLink.Tasks/8.0.22": {
+        "type": "package",
+        "build": {
+          "build/Microsoft.NET.ILLink.Tasks.props": {}
+        }
+      },
+      "Microsoft.Win32.Registry/5.0.0": {
+        "type": "package",
+        "dependencies": {
+          "System.Security.AccessControl": "5.0.0",
+          "System.Security.Principal.Windows": "5.0.0"
+        },
+        "compile": {
+          "ref/netstandard2.0/Microsoft.Win32.Registry.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Win32.Registry.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/netstandard2.0/Microsoft.Win32.Registry.dll": {
+            "assetType": "runtime",
+            "rid": "win"
+          }
+        }
+      },
+      "Newtonsoft.Json/7.0.1": {
+        "type": "package",
+        "compile": {
+          "lib/net45/Newtonsoft.Json.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net45/Newtonsoft.Json.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Niknak.Services.ServiceCore/1.4.2": {
+        "type": "package",
+        "compile": {
+          "lib/net45/Niknak.Services.ServiceCore.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net45/Niknak.Services.ServiceCore.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Niknak.Services.TaskScheduler/1.0.2.2": {
+        "type": "package",
+        "dependencies": {
+          "Newtonsoft.Json": "7.0.1",
+          "Niknak.Services.ServiceCore": "1.4.2"
+        },
+        "compile": {
+          "lib/net45/Niknak.Services.TaskScheduler.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net45/Niknak.Services.TaskScheduler.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Niknak.Services.TaskScheduler.UI/1.0.2.6": {
+        "type": "package",
+        "dependencies": {
+          "Newtonsoft.Json": "7.0.1",
+          "Niknak.Services.ServiceCore": "1.4.2",
+          "Niknak.Services.TaskScheduler": "1.0.2.2"
+        },
+        "compile": {
+          "lib/net45/Niknak.Services.TaskScheduler.UI.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net45/Niknak.Services.TaskScheduler.UI.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "System.CodeDom/8.0.0": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/System.CodeDom.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/System.CodeDom.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net6.0/_._": {}
+        }
+      },
+      "System.Configuration.ConfigurationManager/8.0.0": {
+        "type": "package",
+        "dependencies": {
+          "System.Diagnostics.EventLog": "8.0.0",
+          "System.Security.Cryptography.ProtectedData": "8.0.0"
+        },
+        "compile": {
+          "lib/net8.0/System.Configuration.ConfigurationManager.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/System.Configuration.ConfigurationManager.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net6.0/_._": {}
+        }
+      },
+      "System.Diagnostics.EventLog/10.0.5": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/System.Diagnostics.EventLog.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/System.Diagnostics.EventLog.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net8.0/_._": {}
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.Diagnostics.EventLog.Messages.dll": {
+            "assetType": "runtime",
+            "rid": "win"
+          },
+          "runtimes/win/lib/net8.0/System.Diagnostics.EventLog.dll": {
+            "assetType": "runtime",
+            "rid": "win"
+          }
+        }
+      },
+      "System.Diagnostics.PerformanceCounter/8.0.0": {
+        "type": "package",
+        "dependencies": {
+          "System.Configuration.ConfigurationManager": "8.0.0"
+        },
+        "compile": {
+          "lib/net8.0/System.Diagnostics.PerformanceCounter.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/System.Diagnostics.PerformanceCounter.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net6.0/_._": {}
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.Diagnostics.PerformanceCounter.dll": {
+            "assetType": "runtime",
+            "rid": "win"
+          }
+        }
+      },
+      "System.DirectoryServices/8.0.0": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/System.DirectoryServices.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/System.DirectoryServices.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net6.0/_._": {}
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.DirectoryServices.dll": {
+            "assetType": "runtime",
+            "rid": "win"
+          }
+        }
+      },
+      "System.Management/8.0.0": {
+        "type": "package",
+        "dependencies": {
+          "System.CodeDom": "8.0.0"
+        },
+        "compile": {
+          "lib/net8.0/System.Management.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/System.Management.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net6.0/_._": {}
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.Management.dll": {
+            "assetType": "runtime",
+            "rid": "win"
+          }
+        }
+      },
+      "System.Security.AccessControl/6.0.1": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0/System.Security.AccessControl.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0/System.Security.AccessControl.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/netcoreapp3.1/_._": {}
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net6.0/System.Security.AccessControl.dll": {
+            "assetType": "runtime",
+            "rid": "win"
+          }
+        }
+      },
+      "System.Security.Cryptography.ProtectedData/8.0.0": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/System.Security.Cryptography.ProtectedData.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/System.Security.Cryptography.ProtectedData.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net6.0/_._": {}
+        }
+      },
+      "System.Security.Principal.Windows/5.0.0": {
+        "type": "package",
+        "compile": {
+          "ref/netcoreapp3.0/System.Security.Principal.Windows.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/System.Security.Principal.Windows.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/unix/lib/netcoreapp2.1/System.Security.Principal.Windows.dll": {
+            "assetType": "runtime",
+            "rid": "unix"
+          },
+          "runtimes/win/lib/netcoreapp2.1/System.Security.Principal.Windows.dll": {
+            "assetType": "runtime",
+            "rid": "win"
+          }
+        }
+      },
+      "System.ServiceProcess.ServiceController/10.0.5": {
+        "type": "package",
+        "dependencies": {
+          "System.Diagnostics.EventLog": "10.0.5"
+        },
+        "compile": {
+          "lib/net8.0/System.ServiceProcess.ServiceController.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/System.ServiceProcess.ServiceController.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net8.0/_._": {}
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.ServiceProcess.ServiceController.dll": {
+            "assetType": "runtime",
+            "rid": "win"
+          }
+        }
+      },
+      "TaskScheduler/2.12.2": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.Win32.Registry": "5.0.0",
+          "System.Diagnostics.EventLog": "8.0.1",
+          "System.Security.AccessControl": "6.0.1"
+        },
+        "compile": {
+          "lib/net8.0-windows7.0/Microsoft.Win32.TaskScheduler.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/Microsoft.Win32.TaskScheduler.dll": {
+            "related": ".xml"
+          }
+        },
+        "resource": {
+          "lib/net8.0-windows7.0/de/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net8.0-windows7.0/es/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net8.0-windows7.0/fr/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net8.0-windows7.0/it/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net8.0-windows7.0/ja/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net8.0-windows7.0/pl/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net8.0-windows7.0/ru/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net8.0-windows7.0/sv/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "sv"
+          },
+          "lib/net8.0-windows7.0/tr/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net8.0-windows7.0/zh-CN/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "zh-CN"
+          },
+          "lib/net8.0-windows7.0/zh-Hant/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "TaskSchedulerEditor/2.12.2": {
+        "type": "package",
+        "dependencies": {
+          "AeroWizard": "2.3.1",
+          "GroupControls": "1.9.0",
+          "TaskScheduler": "2.12.2",
+          "TimeSpan2": "2.4.3",
+          "Tulpep.ActiveDirectoryObjectPicker": "3.0.11"
+        },
+        "compile": {
+          "lib/net8.0-windows7.0/Microsoft.Win32.TaskSchedulerEditor.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/Microsoft.Win32.TaskSchedulerEditor.dll": {
+            "related": ".xml"
+          }
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ],
+        "resource": {
+          "lib/net8.0-windows7.0/de/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net8.0-windows7.0/es/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net8.0-windows7.0/fr/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net8.0-windows7.0/it/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net8.0-windows7.0/pl/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net8.0-windows7.0/ru/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net8.0-windows7.0/zh-CN/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "zh-CN"
+          },
+          "lib/net8.0-windows7.0/zh-Hant/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "TimeSpan2/2.4.3": {
+        "type": "package",
+        "dependencies": {
+          "TimeSpan2.Core": "2.4.3"
+        },
+        "compile": {
+          "lib/net7.0-windows7.0/TimeSpan2.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net7.0-windows7.0/TimeSpan2.dll": {
+            "related": ".xml"
+          }
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      },
+      "TimeSpan2.Core/2.4.3": {
+        "type": "package",
+        "compile": {
+          "lib/net7.0/TimeSpan2.Core.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net7.0/TimeSpan2.Core.dll": {
+            "related": ".xml"
+          }
+        },
+        "resource": {
+          "lib/net7.0/ar/TimeSpan2.Core.resources.dll": {
+            "locale": "ar"
+          },
+          "lib/net7.0/da/TimeSpan2.Core.resources.dll": {
+            "locale": "da"
+          },
+          "lib/net7.0/de/TimeSpan2.Core.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net7.0/es/TimeSpan2.Core.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net7.0/fr/TimeSpan2.Core.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net7.0/it/TimeSpan2.Core.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net7.0/ja/TimeSpan2.Core.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net7.0/ko/TimeSpan2.Core.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net7.0/nl/TimeSpan2.Core.resources.dll": {
+            "locale": "nl"
+          },
+          "lib/net7.0/pl/TimeSpan2.Core.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net7.0/pt/TimeSpan2.Core.resources.dll": {
+            "locale": "pt"
+          },
+          "lib/net7.0/ru/TimeSpan2.Core.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net7.0/se/TimeSpan2.Core.resources.dll": {
+            "locale": "se"
+          },
+          "lib/net7.0/sv/TimeSpan2.Core.resources.dll": {
+            "locale": "sv"
+          },
+          "lib/net7.0/tr/TimeSpan2.Core.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net7.0/zh-CN/TimeSpan2.Core.resources.dll": {
+            "locale": "zh-CN"
+          },
+          "lib/net7.0/zh-Hant/TimeSpan2.Core.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Tulpep.ActiveDirectoryObjectPicker/3.0.11": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0-windows7.0/ActiveDirectoryObjectPicker.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0-windows7.0/ActiveDirectoryObjectPicker.dll": {
+            "related": ".xml"
+          }
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      }
+    },
+    "net8.0-windows7.0/win-x64": {
+      "AeroWizard/2.3.1": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0-windows7.0/AeroWizard.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0-windows7.0/AeroWizard.dll": {
+            "related": ".xml"
+          }
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ],
+        "resource": {
+          "lib/net6.0-windows7.0/de/AeroWizard.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net6.0-windows7.0/es/AeroWizard.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net6.0-windows7.0/fr/AeroWizard.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net6.0-windows7.0/it/AeroWizard.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net6.0-windows7.0/pl/AeroWizard.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net6.0-windows7.0/ru/AeroWizard.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net6.0-windows7.0/zh-CN/AeroWizard.resources.dll": {
+            "locale": "zh-CN"
+          },
+          "lib/net6.0-windows7.0/zh-Hant/AeroWizard.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Cassia/2.0.0.60": {
+        "type": "package",
+        "compile": {
+          "lib/2.0/Cassia.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/2.0/Cassia.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "GroupControls/1.9.0": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0-windows7.0/GroupControls.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0-windows7.0/GroupControls.dll": {
+            "related": ".xml"
+          }
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      },
+      "Microsoft.NET.ILLink.Tasks/8.0.22": {
+        "type": "package",
+        "build": {
+          "build/Microsoft.NET.ILLink.Tasks.props": {}
+        }
+      },
+      "Microsoft.Win32.Registry/5.0.0": {
+        "type": "package",
+        "dependencies": {
+          "System.Security.AccessControl": "5.0.0",
+          "System.Security.Principal.Windows": "5.0.0"
+        },
+        "compile": {
+          "ref/netstandard2.0/Microsoft.Win32.Registry.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "runtimes/win/lib/netstandard2.0/Microsoft.Win32.Registry.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Newtonsoft.Json/7.0.1": {
+        "type": "package",
+        "compile": {
+          "lib/net45/Newtonsoft.Json.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net45/Newtonsoft.Json.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Niknak.Services.ServiceCore/1.4.2": {
+        "type": "package",
+        "compile": {
+          "lib/net45/Niknak.Services.ServiceCore.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net45/Niknak.Services.ServiceCore.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Niknak.Services.TaskScheduler/1.0.2.2": {
+        "type": "package",
+        "dependencies": {
+          "Newtonsoft.Json": "7.0.1",
+          "Niknak.Services.ServiceCore": "1.4.2"
+        },
+        "compile": {
+          "lib/net45/Niknak.Services.TaskScheduler.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net45/Niknak.Services.TaskScheduler.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Niknak.Services.TaskScheduler.UI/1.0.2.6": {
+        "type": "package",
+        "dependencies": {
+          "Newtonsoft.Json": "7.0.1",
+          "Niknak.Services.ServiceCore": "1.4.2",
+          "Niknak.Services.TaskScheduler": "1.0.2.2"
+        },
+        "compile": {
+          "lib/net45/Niknak.Services.TaskScheduler.UI.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net45/Niknak.Services.TaskScheduler.UI.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "System.CodeDom/8.0.0": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/System.CodeDom.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/System.CodeDom.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net6.0/_._": {}
+        }
+      },
+      "System.Configuration.ConfigurationManager/8.0.0": {
+        "type": "package",
+        "dependencies": {
+          "System.Diagnostics.EventLog": "8.0.0",
+          "System.Security.Cryptography.ProtectedData": "8.0.0"
+        },
+        "compile": {
+          "lib/net8.0/System.Configuration.ConfigurationManager.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/System.Configuration.ConfigurationManager.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net6.0/_._": {}
+        }
+      },
+      "System.Diagnostics.EventLog/10.0.5": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/System.Diagnostics.EventLog.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "runtimes/win/lib/net8.0/System.Diagnostics.EventLog.Messages.dll": {},
+          "runtimes/win/lib/net8.0/System.Diagnostics.EventLog.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net8.0/_._": {}
+        }
+      },
+      "System.Diagnostics.PerformanceCounter/8.0.0": {
+        "type": "package",
+        "dependencies": {
+          "System.Configuration.ConfigurationManager": "8.0.0"
+        },
+        "compile": {
+          "lib/net8.0/System.Diagnostics.PerformanceCounter.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "runtimes/win/lib/net8.0/System.Diagnostics.PerformanceCounter.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net6.0/_._": {}
+        }
+      },
+      "System.DirectoryServices/8.0.0": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/System.DirectoryServices.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "runtimes/win/lib/net8.0/System.DirectoryServices.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net6.0/_._": {}
+        }
+      },
+      "System.Management/8.0.0": {
+        "type": "package",
+        "dependencies": {
+          "System.CodeDom": "8.0.0"
+        },
+        "compile": {
+          "lib/net8.0/System.Management.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "runtimes/win/lib/net8.0/System.Management.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net6.0/_._": {}
+        }
+      },
+      "System.Security.AccessControl/6.0.1": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0/System.Security.AccessControl.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "runtimes/win/lib/net6.0/System.Security.AccessControl.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/netcoreapp3.1/_._": {}
+        }
+      },
+      "System.Security.Cryptography.ProtectedData/8.0.0": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/System.Security.Cryptography.ProtectedData.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/System.Security.Cryptography.ProtectedData.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net6.0/_._": {}
+        }
+      },
+      "System.Security.Principal.Windows/5.0.0": {
+        "type": "package",
+        "compile": {
+          "ref/netcoreapp3.0/System.Security.Principal.Windows.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "runtimes/win/lib/netcoreapp2.1/System.Security.Principal.Windows.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "System.ServiceProcess.ServiceController/10.0.5": {
+        "type": "package",
+        "dependencies": {
+          "System.Diagnostics.EventLog": "10.0.5"
+        },
+        "compile": {
+          "lib/net8.0/System.ServiceProcess.ServiceController.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "runtimes/win/lib/net8.0/System.ServiceProcess.ServiceController.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net8.0/_._": {}
+        }
+      },
+      "TaskScheduler/2.12.2": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.Win32.Registry": "5.0.0",
+          "System.Diagnostics.EventLog": "8.0.1",
+          "System.Security.AccessControl": "6.0.1"
+        },
+        "compile": {
+          "lib/net8.0-windows7.0/Microsoft.Win32.TaskScheduler.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/Microsoft.Win32.TaskScheduler.dll": {
+            "related": ".xml"
+          }
+        },
+        "resource": {
+          "lib/net8.0-windows7.0/de/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net8.0-windows7.0/es/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net8.0-windows7.0/fr/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net8.0-windows7.0/it/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net8.0-windows7.0/ja/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net8.0-windows7.0/pl/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net8.0-windows7.0/ru/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net8.0-windows7.0/sv/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "sv"
+          },
+          "lib/net8.0-windows7.0/tr/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net8.0-windows7.0/zh-CN/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "zh-CN"
+          },
+          "lib/net8.0-windows7.0/zh-Hant/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "TaskSchedulerEditor/2.12.2": {
+        "type": "package",
+        "dependencies": {
+          "AeroWizard": "2.3.1",
+          "GroupControls": "1.9.0",
+          "TaskScheduler": "2.12.2",
+          "TimeSpan2": "2.4.3",
+          "Tulpep.ActiveDirectoryObjectPicker": "3.0.11"
+        },
+        "compile": {
+          "lib/net8.0-windows7.0/Microsoft.Win32.TaskSchedulerEditor.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/Microsoft.Win32.TaskSchedulerEditor.dll": {
+            "related": ".xml"
+          }
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ],
+        "resource": {
+          "lib/net8.0-windows7.0/de/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net8.0-windows7.0/es/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net8.0-windows7.0/fr/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net8.0-windows7.0/it/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net8.0-windows7.0/pl/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net8.0-windows7.0/ru/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net8.0-windows7.0/zh-CN/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "zh-CN"
+          },
+          "lib/net8.0-windows7.0/zh-Hant/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "TimeSpan2/2.4.3": {
+        "type": "package",
+        "dependencies": {
+          "TimeSpan2.Core": "2.4.3"
+        },
+        "compile": {
+          "lib/net7.0-windows7.0/TimeSpan2.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net7.0-windows7.0/TimeSpan2.dll": {
+            "related": ".xml"
+          }
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      },
+      "TimeSpan2.Core/2.4.3": {
+        "type": "package",
+        "compile": {
+          "lib/net7.0/TimeSpan2.Core.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net7.0/TimeSpan2.Core.dll": {
+            "related": ".xml"
+          }
+        },
+        "resource": {
+          "lib/net7.0/ar/TimeSpan2.Core.resources.dll": {
+            "locale": "ar"
+          },
+          "lib/net7.0/da/TimeSpan2.Core.resources.dll": {
+            "locale": "da"
+          },
+          "lib/net7.0/de/TimeSpan2.Core.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net7.0/es/TimeSpan2.Core.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net7.0/fr/TimeSpan2.Core.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net7.0/it/TimeSpan2.Core.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net7.0/ja/TimeSpan2.Core.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net7.0/ko/TimeSpan2.Core.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net7.0/nl/TimeSpan2.Core.resources.dll": {
+            "locale": "nl"
+          },
+          "lib/net7.0/pl/TimeSpan2.Core.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net7.0/pt/TimeSpan2.Core.resources.dll": {
+            "locale": "pt"
+          },
+          "lib/net7.0/ru/TimeSpan2.Core.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net7.0/se/TimeSpan2.Core.resources.dll": {
+            "locale": "se"
+          },
+          "lib/net7.0/sv/TimeSpan2.Core.resources.dll": {
+            "locale": "sv"
+          },
+          "lib/net7.0/tr/TimeSpan2.Core.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net7.0/zh-CN/TimeSpan2.Core.resources.dll": {
+            "locale": "zh-CN"
+          },
+          "lib/net7.0/zh-Hant/TimeSpan2.Core.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Tulpep.ActiveDirectoryObjectPicker/3.0.11": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0-windows7.0/ActiveDirectoryObjectPicker.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0-windows7.0/ActiveDirectoryObjectPicker.dll": {
+            "related": ".xml"
+          }
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      }
+    }
+  },
+  "libraries": {
+    "AeroWizard/2.3.1": {
+      "sha512": "z0UBaPIvYdJPzEzk08tmUBWIfgnB2ehQXolqH7OmGl5UR3qCe06uGPuIo666Pamomzmqmh32CZSBbkpNE3DvUQ==",
+      "type": "package",
+      "path": "aerowizard/2.3.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "WizardControlIcon48.png",
+        "aerowizard.2.3.1.nupkg.sha512",
+        "aerowizard.nuspec",
+        "lib/net20/AeroWizard.dll",
+        "lib/net20/AeroWizard.xml",
+        "lib/net20/de/AeroWizard.resources.dll",
+        "lib/net20/es/AeroWizard.resources.dll",
+        "lib/net20/fr/AeroWizard.resources.dll",
+        "lib/net20/it/AeroWizard.resources.dll",
+        "lib/net20/pl/AeroWizard.resources.dll",
+        "lib/net20/ru/AeroWizard.resources.dll",
+        "lib/net20/zh-CN/AeroWizard.resources.dll",
+        "lib/net20/zh-Hant/AeroWizard.resources.dll",
+        "lib/net35/AeroWizard.dll",
+        "lib/net35/AeroWizard.xml",
+        "lib/net35/de/AeroWizard.resources.dll",
+        "lib/net35/es/AeroWizard.resources.dll",
+        "lib/net35/fr/AeroWizard.resources.dll",
+        "lib/net35/it/AeroWizard.resources.dll",
+        "lib/net35/pl/AeroWizard.resources.dll",
+        "lib/net35/ru/AeroWizard.resources.dll",
+        "lib/net35/zh-CN/AeroWizard.resources.dll",
+        "lib/net35/zh-Hant/AeroWizard.resources.dll",
+        "lib/net40/AeroWizard.dll",
+        "lib/net40/AeroWizard.xml",
+        "lib/net40/de/AeroWizard.resources.dll",
+        "lib/net40/es/AeroWizard.resources.dll",
+        "lib/net40/fr/AeroWizard.resources.dll",
+        "lib/net40/it/AeroWizard.resources.dll",
+        "lib/net40/pl/AeroWizard.resources.dll",
+        "lib/net40/ru/AeroWizard.resources.dll",
+        "lib/net40/zh-CN/AeroWizard.resources.dll",
+        "lib/net40/zh-Hant/AeroWizard.resources.dll",
+        "lib/net45/AeroWizard.dll",
+        "lib/net45/AeroWizard.xml",
+        "lib/net45/de/AeroWizard.resources.dll",
+        "lib/net45/es/AeroWizard.resources.dll",
+        "lib/net45/fr/AeroWizard.resources.dll",
+        "lib/net45/it/AeroWizard.resources.dll",
+        "lib/net45/pl/AeroWizard.resources.dll",
+        "lib/net45/ru/AeroWizard.resources.dll",
+        "lib/net45/zh-CN/AeroWizard.resources.dll",
+        "lib/net45/zh-Hant/AeroWizard.resources.dll",
+        "lib/net5.0-windows7.0/AeroWizard.dll",
+        "lib/net5.0-windows7.0/AeroWizard.xml",
+        "lib/net5.0-windows7.0/de/AeroWizard.resources.dll",
+        "lib/net5.0-windows7.0/es/AeroWizard.resources.dll",
+        "lib/net5.0-windows7.0/fr/AeroWizard.resources.dll",
+        "lib/net5.0-windows7.0/it/AeroWizard.resources.dll",
+        "lib/net5.0-windows7.0/pl/AeroWizard.resources.dll",
+        "lib/net5.0-windows7.0/ru/AeroWizard.resources.dll",
+        "lib/net5.0-windows7.0/zh-CN/AeroWizard.resources.dll",
+        "lib/net5.0-windows7.0/zh-Hant/AeroWizard.resources.dll",
+        "lib/net6.0-windows7.0/AeroWizard.dll",
+        "lib/net6.0-windows7.0/AeroWizard.xml",
+        "lib/net6.0-windows7.0/de/AeroWizard.resources.dll",
+        "lib/net6.0-windows7.0/es/AeroWizard.resources.dll",
+        "lib/net6.0-windows7.0/fr/AeroWizard.resources.dll",
+        "lib/net6.0-windows7.0/it/AeroWizard.resources.dll",
+        "lib/net6.0-windows7.0/pl/AeroWizard.resources.dll",
+        "lib/net6.0-windows7.0/ru/AeroWizard.resources.dll",
+        "lib/net6.0-windows7.0/zh-CN/AeroWizard.resources.dll",
+        "lib/net6.0-windows7.0/zh-Hant/AeroWizard.resources.dll"
+      ]
+    },
+    "Cassia/2.0.0.60": {
+      "sha512": "kbUg8zICKQ0ZQOx2pvqyQiKJV4g7GaRsswSuPzecnuElErQ/TE9EKk1NYPrWCBH5VdMvAXvao2ngRZM7cQ4sgw==",
+      "type": "package",
+      "path": "cassia/2.0.0.60",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "cassia.2.0.0.60.nupkg.sha512",
+        "cassia.nuspec",
+        "lib/2.0/Cassia.dll",
+        "lib/2.0/Cassia.xml"
+      ]
+    },
+    "GroupControls/1.9.0": {
+      "sha512": "8a8+Vlh0d3lTIvTtYQxS1gy4/gkOnAXW8s93qt08Z1k0mXF+hDatOsfgtxiyhR7JG9xmtZUy2r7M8rrEZf0imA==",
+      "type": "package",
+      "path": "groupcontrols/1.9.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "groupcontrols.1.9.0.nupkg.sha512",
+        "groupcontrols.nuspec",
+        "lib/net20/GroupControls.dll",
+        "lib/net20/GroupControls.xml",
+        "lib/net35/GroupControls.dll",
+        "lib/net35/GroupControls.xml",
+        "lib/net40/GroupControls.dll",
+        "lib/net40/GroupControls.xml",
+        "lib/net45/GroupControls.dll",
+        "lib/net45/GroupControls.xml",
+        "lib/net5.0-windows7.0/GroupControls.dll",
+        "lib/net5.0-windows7.0/GroupControls.xml",
+        "lib/net6.0-windows7.0/GroupControls.dll",
+        "lib/net6.0-windows7.0/GroupControls.xml"
+      ]
+    },
+    "Microsoft.NET.ILLink.Tasks/8.0.22": {
+      "sha512": "MhcMithKEiyyNkD2ZfbDZPmcOdi0GheGfg8saEIIEfD/fol3iHmcV8TsZkD4ZYz5gdUuoX4YtlVySUU7Sxl9SQ==",
+      "type": "package",
+      "path": "microsoft.net.illink.tasks/8.0.22",
+      "hasTools": true,
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "LICENSE.TXT",
+        "Sdk/Sdk.props",
+        "THIRD-PARTY-NOTICES.TXT",
+        "analyzers/dotnet/cs/ILLink.CodeFixProvider.dll",
+        "analyzers/dotnet/cs/ILLink.RoslynAnalyzer.dll",
+        "build/Microsoft.NET.ILLink.Analyzers.props",
+        "build/Microsoft.NET.ILLink.Tasks.props",
+        "build/Microsoft.NET.ILLink.targets",
+        "microsoft.net.illink.tasks.8.0.22.nupkg.sha512",
+        "microsoft.net.illink.tasks.nuspec",
+        "tools/net472/ILLink.Tasks.dll",
+        "tools/net472/ILLink.Tasks.dll.config",
+        "tools/net472/Mono.Cecil.Mdb.dll",
+        "tools/net472/Mono.Cecil.Pdb.dll",
+        "tools/net472/Mono.Cecil.Rocks.dll",
+        "tools/net472/Mono.Cecil.dll",
+        "tools/net472/Sdk/Sdk.props",
+        "tools/net472/System.Buffers.dll",
+        "tools/net472/System.Collections.Immutable.dll",
+        "tools/net472/System.Memory.dll",
+        "tools/net472/System.Numerics.Vectors.dll",
+        "tools/net472/System.Reflection.Metadata.dll",
+        "tools/net472/System.Runtime.CompilerServices.Unsafe.dll",
+        "tools/net472/build/Microsoft.NET.ILLink.Analyzers.props",
+        "tools/net472/build/Microsoft.NET.ILLink.Tasks.props",
+        "tools/net472/build/Microsoft.NET.ILLink.targets",
+        "tools/net8.0/ILLink.Tasks.deps.json",
+        "tools/net8.0/ILLink.Tasks.dll",
+        "tools/net8.0/Mono.Cecil.Mdb.dll",
+        "tools/net8.0/Mono.Cecil.Pdb.dll",
+        "tools/net8.0/Mono.Cecil.Rocks.dll",
+        "tools/net8.0/Mono.Cecil.dll",
+        "tools/net8.0/Sdk/Sdk.props",
+        "tools/net8.0/build/Microsoft.NET.ILLink.Analyzers.props",
+        "tools/net8.0/build/Microsoft.NET.ILLink.Tasks.props",
+        "tools/net8.0/build/Microsoft.NET.ILLink.targets",
+        "tools/net8.0/illink.deps.json",
+        "tools/net8.0/illink.dll",
+        "tools/net8.0/illink.runtimeconfig.json",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "Microsoft.Win32.Registry/5.0.0": {
+      "sha512": "dDoKi0PnDz31yAyETfRntsLArTlVAVzUzCIvvEDsDsucrl33Dl8pIJG06ePTJTI3tGpeyHS9Cq7Foc/s4EeKcg==",
+      "type": "package",
+      "path": "microsoft.win32.registry/5.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "LICENSE.TXT",
+        "THIRD-PARTY-NOTICES.TXT",
+        "lib/net46/Microsoft.Win32.Registry.dll",
+        "lib/net461/Microsoft.Win32.Registry.dll",
+        "lib/net461/Microsoft.Win32.Registry.xml",
+        "lib/netstandard1.3/Microsoft.Win32.Registry.dll",
+        "lib/netstandard2.0/Microsoft.Win32.Registry.dll",
+        "lib/netstandard2.0/Microsoft.Win32.Registry.xml",
+        "microsoft.win32.registry.5.0.0.nupkg.sha512",
+        "microsoft.win32.registry.nuspec",
+        "ref/net46/Microsoft.Win32.Registry.dll",
+        "ref/net461/Microsoft.Win32.Registry.dll",
+        "ref/net461/Microsoft.Win32.Registry.xml",
+        "ref/netstandard1.3/Microsoft.Win32.Registry.dll",
+        "ref/netstandard1.3/Microsoft.Win32.Registry.xml",
+        "ref/netstandard1.3/de/Microsoft.Win32.Registry.xml",
+        "ref/netstandard1.3/es/Microsoft.Win32.Registry.xml",
+        "ref/netstandard1.3/fr/Microsoft.Win32.Registry.xml",
+        "ref/netstandard1.3/it/Microsoft.Win32.Registry.xml",
+        "ref/netstandard1.3/ja/Microsoft.Win32.Registry.xml",
+        "ref/netstandard1.3/ko/Microsoft.Win32.Registry.xml",
+        "ref/netstandard1.3/ru/Microsoft.Win32.Registry.xml",
+        "ref/netstandard1.3/zh-hans/Microsoft.Win32.Registry.xml",
+        "ref/netstandard1.3/zh-hant/Microsoft.Win32.Registry.xml",
+        "ref/netstandard2.0/Microsoft.Win32.Registry.dll",
+        "ref/netstandard2.0/Microsoft.Win32.Registry.xml",
+        "runtimes/win/lib/net46/Microsoft.Win32.Registry.dll",
+        "runtimes/win/lib/net461/Microsoft.Win32.Registry.dll",
+        "runtimes/win/lib/net461/Microsoft.Win32.Registry.xml",
+        "runtimes/win/lib/netstandard1.3/Microsoft.Win32.Registry.dll",
+        "runtimes/win/lib/netstandard2.0/Microsoft.Win32.Registry.dll",
+        "runtimes/win/lib/netstandard2.0/Microsoft.Win32.Registry.xml",
+        "useSharedDesignerContext.txt",
+        "version.txt"
+      ]
+    },
+    "Newtonsoft.Json/7.0.1": {
+      "sha512": "q3V4KLetMLnt1gpAVWgtXnHjKs0UG/RalBc29u2ZKxd5t5Ze4JBL5WiiYIklJyK/5CRiIiNwigVQUo0FgbsuWA==",
+      "type": "package",
+      "path": "newtonsoft.json/7.0.1",
+      "hasTools": true,
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net20/Newtonsoft.Json.dll",
+        "lib/net20/Newtonsoft.Json.xml",
+        "lib/net35/Newtonsoft.Json.dll",
+        "lib/net35/Newtonsoft.Json.xml",
+        "lib/net40/Newtonsoft.Json.dll",
+        "lib/net40/Newtonsoft.Json.xml",
+        "lib/net45/Newtonsoft.Json.dll",
+        "lib/net45/Newtonsoft.Json.xml",
+        "lib/portable-net40+sl5+wp80+win8+wpa81/Newtonsoft.Json.dll",
+        "lib/portable-net40+sl5+wp80+win8+wpa81/Newtonsoft.Json.xml",
+        "lib/portable-net45+wp80+win8+wpa81+dnxcore50/Newtonsoft.Json.dll",
+        "lib/portable-net45+wp80+win8+wpa81+dnxcore50/Newtonsoft.Json.xml",
+        "newtonsoft.json.7.0.1.nupkg.sha512",
+        "newtonsoft.json.nuspec",
+        "tools/install.ps1"
+      ]
+    },
+    "Niknak.Services.ServiceCore/1.4.2": {
+      "sha512": "Ad/dg8SRU/HZW2QEWw4PPQaEkTWbhqGiaJIHM6ql2xBJ+MAEdm47P/ehd1LnTVQbpR8sddZbqSnyxfh3nAGDgw==",
+      "type": "package",
+      "path": "niknak.services.servicecore/1.4.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net45/Niknak.Services.ServiceCore.dll",
+        "lib/net45/Niknak.Services.ServiceCore.xml",
+        "niknak.services.servicecore.1.4.2.nupkg.sha512",
+        "niknak.services.servicecore.nuspec"
+      ]
+    },
+    "Niknak.Services.TaskScheduler/1.0.2.2": {
+      "sha512": "UoMPEizdZU9dn26fx1JmIhFwqBEB4nmF/OREJi7jtG/Q24dP9Eww24KRJvL51zrMpVrWzKk4VPULqegrJegepQ==",
+      "type": "package",
+      "path": "niknak.services.taskscheduler/1.0.2.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net45/Niknak.Services.TaskScheduler.dll",
+        "lib/net45/Niknak.Services.TaskScheduler.xml",
+        "niknak.services.taskscheduler.1.0.2.2.nupkg.sha512",
+        "niknak.services.taskscheduler.nuspec"
+      ]
+    },
+    "Niknak.Services.TaskScheduler.UI/1.0.2.6": {
+      "sha512": "PunRet/9sr8Kc8rnk9LAWXs3QjpguiT4HZcwpwNpyYwjJJjmriQ4uOsYTH3gUjU2ck25Ev0wn62XjyiSLoeXOA==",
+      "type": "package",
+      "path": "niknak.services.taskscheduler.ui/1.0.2.6",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net45/Niknak.Services.TaskScheduler.UI.dll",
+        "lib/net45/Niknak.Services.TaskScheduler.UI.xml",
+        "niknak.services.taskscheduler.ui.1.0.2.6.nupkg.sha512",
+        "niknak.services.taskscheduler.ui.nuspec"
+      ]
+    },
+    "System.CodeDom/8.0.0": {
+      "sha512": "WTlRjL6KWIMr/pAaq3rYqh0TJlzpouaQ/W1eelssHgtlwHAH25jXTkUphTYx9HaIIf7XA6qs/0+YhtLEQRkJ+Q==",
+      "type": "package",
+      "path": "system.codedom/8.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "LICENSE.TXT",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net461/System.CodeDom.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/net6.0/_._",
+        "buildTransitive/netcoreapp2.0/System.CodeDom.targets",
+        "lib/net462/System.CodeDom.dll",
+        "lib/net462/System.CodeDom.xml",
+        "lib/net6.0/System.CodeDom.dll",
+        "lib/net6.0/System.CodeDom.xml",
+        "lib/net7.0/System.CodeDom.dll",
+        "lib/net7.0/System.CodeDom.xml",
+        "lib/net8.0/System.CodeDom.dll",
+        "lib/net8.0/System.CodeDom.xml",
+        "lib/netstandard2.0/System.CodeDom.dll",
+        "lib/netstandard2.0/System.CodeDom.xml",
+        "system.codedom.8.0.0.nupkg.sha512",
+        "system.codedom.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "System.Configuration.ConfigurationManager/8.0.0": {
+      "sha512": "JlYi9XVvIREURRUlGMr1F6vOFLk7YSY4p1vHo4kX3tQ0AGrjqlRWHDi66ImHhy6qwXBG3BJ6Y1QlYQ+Qz6Xgww==",
+      "type": "package",
+      "path": "system.configuration.configurationmanager/8.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "LICENSE.TXT",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net461/System.Configuration.ConfigurationManager.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/net6.0/_._",
+        "buildTransitive/netcoreapp2.0/System.Configuration.ConfigurationManager.targets",
+        "lib/net462/System.Configuration.ConfigurationManager.dll",
+        "lib/net462/System.Configuration.ConfigurationManager.xml",
+        "lib/net6.0/System.Configuration.ConfigurationManager.dll",
+        "lib/net6.0/System.Configuration.ConfigurationManager.xml",
+        "lib/net7.0/System.Configuration.ConfigurationManager.dll",
+        "lib/net7.0/System.Configuration.ConfigurationManager.xml",
+        "lib/net8.0/System.Configuration.ConfigurationManager.dll",
+        "lib/net8.0/System.Configuration.ConfigurationManager.xml",
+        "lib/netstandard2.0/System.Configuration.ConfigurationManager.dll",
+        "lib/netstandard2.0/System.Configuration.ConfigurationManager.xml",
+        "system.configuration.configurationmanager.8.0.0.nupkg.sha512",
+        "system.configuration.configurationmanager.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "System.Diagnostics.EventLog/10.0.5": {
+      "sha512": "wugvy+pBVzjQEnRs9wMTWwoaeNFX3hsaHeVHFDIvJSWXp7wfmNWu3mxAwBIE6pyW+g6+rHa1Of5fTzb0QVqUTA==",
+      "type": "package",
+      "path": "system.diagnostics.eventlog/10.0.5",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net461/System.Diagnostics.EventLog.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/net8.0/_._",
+        "buildTransitive/netcoreapp2.0/System.Diagnostics.EventLog.targets",
+        "lib/net10.0/System.Diagnostics.EventLog.dll",
+        "lib/net10.0/System.Diagnostics.EventLog.xml",
+        "lib/net462/System.Diagnostics.EventLog.dll",
+        "lib/net462/System.Diagnostics.EventLog.xml",
+        "lib/net8.0/System.Diagnostics.EventLog.dll",
+        "lib/net8.0/System.Diagnostics.EventLog.xml",
+        "lib/net9.0/System.Diagnostics.EventLog.dll",
+        "lib/net9.0/System.Diagnostics.EventLog.xml",
+        "lib/netstandard2.0/System.Diagnostics.EventLog.dll",
+        "lib/netstandard2.0/System.Diagnostics.EventLog.xml",
+        "runtimes/win/lib/net10.0/System.Diagnostics.EventLog.Messages.dll",
+        "runtimes/win/lib/net10.0/System.Diagnostics.EventLog.dll",
+        "runtimes/win/lib/net10.0/System.Diagnostics.EventLog.xml",
+        "runtimes/win/lib/net8.0/System.Diagnostics.EventLog.Messages.dll",
+        "runtimes/win/lib/net8.0/System.Diagnostics.EventLog.dll",
+        "runtimes/win/lib/net8.0/System.Diagnostics.EventLog.xml",
+        "runtimes/win/lib/net9.0/System.Diagnostics.EventLog.Messages.dll",
+        "runtimes/win/lib/net9.0/System.Diagnostics.EventLog.dll",
+        "runtimes/win/lib/net9.0/System.Diagnostics.EventLog.xml",
+        "system.diagnostics.eventlog.10.0.5.nupkg.sha512",
+        "system.diagnostics.eventlog.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "System.Diagnostics.PerformanceCounter/8.0.0": {
+      "sha512": "lX6DXxtJqVGWw7N/QmVoiCyVQ+Q/Xp+jVXPr3gLK1jJExSn1qmAjJQeb8gnOYeeBTG3E3PmG1nu92eYj/TEjpg==",
+      "type": "package",
+      "path": "system.diagnostics.performancecounter/8.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "LICENSE.TXT",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net461/System.Diagnostics.PerformanceCounter.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/net6.0/_._",
+        "buildTransitive/netcoreapp2.0/System.Diagnostics.PerformanceCounter.targets",
+        "lib/net462/System.Diagnostics.PerformanceCounter.dll",
+        "lib/net462/System.Diagnostics.PerformanceCounter.xml",
+        "lib/net6.0/System.Diagnostics.PerformanceCounter.dll",
+        "lib/net6.0/System.Diagnostics.PerformanceCounter.xml",
+        "lib/net7.0/System.Diagnostics.PerformanceCounter.dll",
+        "lib/net7.0/System.Diagnostics.PerformanceCounter.xml",
+        "lib/net8.0/System.Diagnostics.PerformanceCounter.dll",
+        "lib/net8.0/System.Diagnostics.PerformanceCounter.xml",
+        "lib/netstandard2.0/System.Diagnostics.PerformanceCounter.dll",
+        "lib/netstandard2.0/System.Diagnostics.PerformanceCounter.xml",
+        "runtimes/win/lib/net6.0/System.Diagnostics.PerformanceCounter.dll",
+        "runtimes/win/lib/net6.0/System.Diagnostics.PerformanceCounter.xml",
+        "runtimes/win/lib/net7.0/System.Diagnostics.PerformanceCounter.dll",
+        "runtimes/win/lib/net7.0/System.Diagnostics.PerformanceCounter.xml",
+        "runtimes/win/lib/net8.0/System.Diagnostics.PerformanceCounter.dll",
+        "runtimes/win/lib/net8.0/System.Diagnostics.PerformanceCounter.xml",
+        "system.diagnostics.performancecounter.8.0.0.nupkg.sha512",
+        "system.diagnostics.performancecounter.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "System.DirectoryServices/8.0.0": {
+      "sha512": "7nit//efUTy1OsAKco2f02PMrwsR2S234N0dVVp84udC77YcvpOQDz5znAWMtgMWBzY1aRJvUW61jo/7vQRfXg==",
+      "type": "package",
+      "path": "system.directoryservices/8.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "LICENSE.TXT",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net6.0/_._",
+        "buildTransitive/netcoreapp2.0/System.DirectoryServices.targets",
+        "lib/net462/_._",
+        "lib/net6.0/System.DirectoryServices.dll",
+        "lib/net6.0/System.DirectoryServices.xml",
+        "lib/net7.0/System.DirectoryServices.dll",
+        "lib/net7.0/System.DirectoryServices.xml",
+        "lib/net8.0/System.DirectoryServices.dll",
+        "lib/net8.0/System.DirectoryServices.xml",
+        "lib/netstandard2.0/System.DirectoryServices.dll",
+        "lib/netstandard2.0/System.DirectoryServices.xml",
+        "runtimes/win/lib/net6.0/System.DirectoryServices.dll",
+        "runtimes/win/lib/net6.0/System.DirectoryServices.xml",
+        "runtimes/win/lib/net7.0/System.DirectoryServices.dll",
+        "runtimes/win/lib/net7.0/System.DirectoryServices.xml",
+        "runtimes/win/lib/net8.0/System.DirectoryServices.dll",
+        "runtimes/win/lib/net8.0/System.DirectoryServices.xml",
+        "system.directoryservices.8.0.0.nupkg.sha512",
+        "system.directoryservices.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "System.Management/8.0.0": {
+      "sha512": "jrK22i5LRzxZCfGb+tGmke2VH7oE0DvcDlJ1HAKYU8cPmD8XnpUT0bYn2Gy98GEhGjtfbR/sxKTVb+dE770pfA==",
+      "type": "package",
+      "path": "system.management/8.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "LICENSE.TXT",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net6.0/_._",
+        "buildTransitive/netcoreapp2.0/System.Management.targets",
+        "lib/net462/_._",
+        "lib/net6.0/System.Management.dll",
+        "lib/net6.0/System.Management.xml",
+        "lib/net7.0/System.Management.dll",
+        "lib/net7.0/System.Management.xml",
+        "lib/net8.0/System.Management.dll",
+        "lib/net8.0/System.Management.xml",
+        "lib/netstandard2.0/System.Management.dll",
+        "lib/netstandard2.0/System.Management.xml",
+        "runtimes/win/lib/net6.0/System.Management.dll",
+        "runtimes/win/lib/net6.0/System.Management.xml",
+        "runtimes/win/lib/net7.0/System.Management.dll",
+        "runtimes/win/lib/net7.0/System.Management.xml",
+        "runtimes/win/lib/net8.0/System.Management.dll",
+        "runtimes/win/lib/net8.0/System.Management.xml",
+        "system.management.8.0.0.nupkg.sha512",
+        "system.management.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "System.Security.AccessControl/6.0.1": {
+      "sha512": "IQ4NXP/B3Ayzvw0rDQzVTYsCKyy0Jp9KI6aYcK7UnGVlR9+Awz++TIPCQtPYfLJfOpm8ajowMR09V7quD3sEHw==",
+      "type": "package",
+      "path": "system.security.accesscontrol/6.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "LICENSE.TXT",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/netcoreapp2.0/System.Security.AccessControl.targets",
+        "buildTransitive/netcoreapp3.1/_._",
+        "lib/net461/System.Security.AccessControl.dll",
+        "lib/net461/System.Security.AccessControl.xml",
+        "lib/net6.0/System.Security.AccessControl.dll",
+        "lib/net6.0/System.Security.AccessControl.xml",
+        "lib/netstandard2.0/System.Security.AccessControl.dll",
+        "lib/netstandard2.0/System.Security.AccessControl.xml",
+        "runtimes/win/lib/net461/System.Security.AccessControl.dll",
+        "runtimes/win/lib/net461/System.Security.AccessControl.xml",
+        "runtimes/win/lib/net6.0/System.Security.AccessControl.dll",
+        "runtimes/win/lib/net6.0/System.Security.AccessControl.xml",
+        "runtimes/win/lib/netstandard2.0/System.Security.AccessControl.dll",
+        "runtimes/win/lib/netstandard2.0/System.Security.AccessControl.xml",
+        "system.security.accesscontrol.6.0.1.nupkg.sha512",
+        "system.security.accesscontrol.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "System.Security.Cryptography.ProtectedData/8.0.0": {
+      "sha512": "+TUFINV2q2ifyXauQXRwy4CiBhqvDEDZeVJU7qfxya4aRYOKzVBpN+4acx25VcPB9ywUN6C0n8drWl110PhZEg==",
+      "type": "package",
+      "path": "system.security.cryptography.protecteddata/8.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "LICENSE.TXT",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net461/System.Security.Cryptography.ProtectedData.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/net6.0/_._",
+        "buildTransitive/netcoreapp2.0/System.Security.Cryptography.ProtectedData.targets",
+        "lib/MonoAndroid10/_._",
+        "lib/MonoTouch10/_._",
+        "lib/net462/System.Security.Cryptography.ProtectedData.dll",
+        "lib/net462/System.Security.Cryptography.ProtectedData.xml",
+        "lib/net6.0/System.Security.Cryptography.ProtectedData.dll",
+        "lib/net6.0/System.Security.Cryptography.ProtectedData.xml",
+        "lib/net7.0/System.Security.Cryptography.ProtectedData.dll",
+        "lib/net7.0/System.Security.Cryptography.ProtectedData.xml",
+        "lib/net8.0/System.Security.Cryptography.ProtectedData.dll",
+        "lib/net8.0/System.Security.Cryptography.ProtectedData.xml",
+        "lib/netstandard2.0/System.Security.Cryptography.ProtectedData.dll",
+        "lib/netstandard2.0/System.Security.Cryptography.ProtectedData.xml",
+        "lib/xamarinios10/_._",
+        "lib/xamarinmac20/_._",
+        "lib/xamarintvos10/_._",
+        "lib/xamarinwatchos10/_._",
+        "system.security.cryptography.protecteddata.8.0.0.nupkg.sha512",
+        "system.security.cryptography.protecteddata.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "System.Security.Principal.Windows/5.0.0": {
+      "sha512": "t0MGLukB5WAVU9bO3MGzvlGnyJPgUlcwerXn1kzBRjwLKixT96XV0Uza41W49gVd8zEMFu9vQEFlv0IOrytICA==",
+      "type": "package",
+      "path": "system.security.principal.windows/5.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "LICENSE.TXT",
+        "THIRD-PARTY-NOTICES.TXT",
+        "lib/net46/System.Security.Principal.Windows.dll",
+        "lib/net461/System.Security.Principal.Windows.dll",
+        "lib/net461/System.Security.Principal.Windows.xml",
+        "lib/netstandard1.3/System.Security.Principal.Windows.dll",
+        "lib/netstandard2.0/System.Security.Principal.Windows.dll",
+        "lib/netstandard2.0/System.Security.Principal.Windows.xml",
+        "lib/uap10.0.16299/_._",
+        "ref/net46/System.Security.Principal.Windows.dll",
+        "ref/net461/System.Security.Principal.Windows.dll",
+        "ref/net461/System.Security.Principal.Windows.xml",
+        "ref/netcoreapp3.0/System.Security.Principal.Windows.dll",
+        "ref/netcoreapp3.0/System.Security.Principal.Windows.xml",
+        "ref/netstandard1.3/System.Security.Principal.Windows.dll",
+        "ref/netstandard1.3/System.Security.Principal.Windows.xml",
+        "ref/netstandard1.3/de/System.Security.Principal.Windows.xml",
+        "ref/netstandard1.3/es/System.Security.Principal.Windows.xml",
+        "ref/netstandard1.3/fr/System.Security.Principal.Windows.xml",
+        "ref/netstandard1.3/it/System.Security.Principal.Windows.xml",
+        "ref/netstandard1.3/ja/System.Security.Principal.Windows.xml",
+        "ref/netstandard1.3/ko/System.Security.Principal.Windows.xml",
+        "ref/netstandard1.3/ru/System.Security.Principal.Windows.xml",
+        "ref/netstandard1.3/zh-hans/System.Security.Principal.Windows.xml",
+        "ref/netstandard1.3/zh-hant/System.Security.Principal.Windows.xml",
+        "ref/netstandard2.0/System.Security.Principal.Windows.dll",
+        "ref/netstandard2.0/System.Security.Principal.Windows.xml",
+        "ref/uap10.0.16299/_._",
+        "runtimes/unix/lib/netcoreapp2.0/System.Security.Principal.Windows.dll",
+        "runtimes/unix/lib/netcoreapp2.0/System.Security.Principal.Windows.xml",
+        "runtimes/unix/lib/netcoreapp2.1/System.Security.Principal.Windows.dll",
+        "runtimes/unix/lib/netcoreapp2.1/System.Security.Principal.Windows.xml",
+        "runtimes/win/lib/net46/System.Security.Principal.Windows.dll",
+        "runtimes/win/lib/net461/System.Security.Principal.Windows.dll",
+        "runtimes/win/lib/net461/System.Security.Principal.Windows.xml",
+        "runtimes/win/lib/netcoreapp2.0/System.Security.Principal.Windows.dll",
+        "runtimes/win/lib/netcoreapp2.0/System.Security.Principal.Windows.xml",
+        "runtimes/win/lib/netcoreapp2.1/System.Security.Principal.Windows.dll",
+        "runtimes/win/lib/netcoreapp2.1/System.Security.Principal.Windows.xml",
+        "runtimes/win/lib/netstandard1.3/System.Security.Principal.Windows.dll",
+        "runtimes/win/lib/uap10.0.16299/_._",
+        "system.security.principal.windows.5.0.0.nupkg.sha512",
+        "system.security.principal.windows.nuspec",
+        "useSharedDesignerContext.txt",
+        "version.txt"
+      ]
+    },
+    "System.ServiceProcess.ServiceController/10.0.5": {
+      "sha512": "L7pataU51CVJkdfIxpH6wY1buML9zsi9ZVWYaCOLM1AMpd4wQ0StzbOb8OGZAfwCyK/oyKEYcCZrWAi4GgP3lg==",
+      "type": "package",
+      "path": "system.serviceprocess.servicecontroller/10.0.5",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net461/System.ServiceProcess.ServiceController.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/net8.0/_._",
+        "buildTransitive/netcoreapp2.0/System.ServiceProcess.ServiceController.targets",
+        "lib/net10.0/System.ServiceProcess.ServiceController.dll",
+        "lib/net10.0/System.ServiceProcess.ServiceController.xml",
+        "lib/net462/System.ServiceProcess.ServiceController.dll",
+        "lib/net462/System.ServiceProcess.ServiceController.xml",
+        "lib/net8.0/System.ServiceProcess.ServiceController.dll",
+        "lib/net8.0/System.ServiceProcess.ServiceController.xml",
+        "lib/net9.0/System.ServiceProcess.ServiceController.dll",
+        "lib/net9.0/System.ServiceProcess.ServiceController.xml",
+        "lib/netstandard2.0/System.ServiceProcess.ServiceController.dll",
+        "lib/netstandard2.0/System.ServiceProcess.ServiceController.xml",
+        "runtimes/win/lib/net10.0/System.ServiceProcess.ServiceController.dll",
+        "runtimes/win/lib/net10.0/System.ServiceProcess.ServiceController.xml",
+        "runtimes/win/lib/net8.0/System.ServiceProcess.ServiceController.dll",
+        "runtimes/win/lib/net8.0/System.ServiceProcess.ServiceController.xml",
+        "runtimes/win/lib/net9.0/System.ServiceProcess.ServiceController.dll",
+        "runtimes/win/lib/net9.0/System.ServiceProcess.ServiceController.xml",
+        "system.serviceprocess.servicecontroller.10.0.5.nupkg.sha512",
+        "system.serviceprocess.servicecontroller.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "TaskScheduler/2.12.2": {
+      "sha512": "glpAb3VrwfdAofp6PIyAzL0ZeTV7XUJ8muu0oZoTeyU5jtk2sMJ6QAMRRuFbovcaj+SBJiEUGklxIWOqQoxshA==",
+      "type": "package",
+      "path": "taskscheduler/2.12.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "TaskService.md",
+        "lib/net45/Microsoft.Win32.TaskScheduler.dll",
+        "lib/net45/Microsoft.Win32.TaskScheduler.xml",
+        "lib/net45/de/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net45/es/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net45/fr/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net45/it/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net45/ja/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net45/pl/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net45/ru/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net45/sv/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net45/tr/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net45/zh-CN/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net45/zh-Hant/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net48/Microsoft.Win32.TaskScheduler.dll",
+        "lib/net48/Microsoft.Win32.TaskScheduler.xml",
+        "lib/net48/de/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net48/es/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net48/fr/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net48/it/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net48/ja/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net48/pl/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net48/ru/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net48/sv/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net48/tr/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net48/zh-CN/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net48/zh-Hant/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net6.0-windows7.0/Microsoft.Win32.TaskScheduler.dll",
+        "lib/net6.0-windows7.0/Microsoft.Win32.TaskScheduler.xml",
+        "lib/net6.0-windows7.0/de/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net6.0-windows7.0/es/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net6.0-windows7.0/fr/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net6.0-windows7.0/it/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net6.0-windows7.0/ja/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net6.0-windows7.0/pl/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net6.0-windows7.0/ru/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net6.0-windows7.0/sv/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net6.0-windows7.0/tr/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net6.0-windows7.0/zh-CN/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net6.0-windows7.0/zh-Hant/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net7.0-windows7.0/Microsoft.Win32.TaskScheduler.dll",
+        "lib/net7.0-windows7.0/Microsoft.Win32.TaskScheduler.xml",
+        "lib/net7.0-windows7.0/de/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net7.0-windows7.0/es/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net7.0-windows7.0/fr/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net7.0-windows7.0/it/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net7.0-windows7.0/ja/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net7.0-windows7.0/pl/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net7.0-windows7.0/ru/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net7.0-windows7.0/sv/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net7.0-windows7.0/tr/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net7.0-windows7.0/zh-CN/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net7.0-windows7.0/zh-Hant/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net8.0-windows7.0/Microsoft.Win32.TaskScheduler.dll",
+        "lib/net8.0-windows7.0/Microsoft.Win32.TaskScheduler.xml",
+        "lib/net8.0-windows7.0/de/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net8.0-windows7.0/es/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net8.0-windows7.0/fr/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net8.0-windows7.0/it/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net8.0-windows7.0/ja/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net8.0-windows7.0/pl/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net8.0-windows7.0/ru/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net8.0-windows7.0/sv/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net8.0-windows7.0/tr/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net8.0-windows7.0/zh-CN/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net8.0-windows7.0/zh-Hant/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net9.0-windows7.0/Microsoft.Win32.TaskScheduler.dll",
+        "lib/net9.0-windows7.0/Microsoft.Win32.TaskScheduler.xml",
+        "lib/net9.0-windows7.0/de/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net9.0-windows7.0/es/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net9.0-windows7.0/fr/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net9.0-windows7.0/it/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net9.0-windows7.0/ja/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net9.0-windows7.0/pl/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net9.0-windows7.0/ru/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net9.0-windows7.0/sv/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net9.0-windows7.0/tr/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net9.0-windows7.0/zh-CN/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/net9.0-windows7.0/zh-Hant/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netcoreapp3.1/Microsoft.Win32.TaskScheduler.dll",
+        "lib/netcoreapp3.1/Microsoft.Win32.TaskScheduler.xml",
+        "lib/netcoreapp3.1/de/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netcoreapp3.1/es/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netcoreapp3.1/fr/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netcoreapp3.1/it/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netcoreapp3.1/ja/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netcoreapp3.1/pl/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netcoreapp3.1/ru/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netcoreapp3.1/sv/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netcoreapp3.1/tr/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netcoreapp3.1/zh-CN/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netcoreapp3.1/zh-Hant/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.0/Microsoft.Win32.TaskScheduler.dll",
+        "lib/netstandard2.0/Microsoft.Win32.TaskScheduler.xml",
+        "lib/netstandard2.0/de/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.0/es/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.0/fr/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.0/it/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.0/ja/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.0/pl/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.0/ru/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.0/sv/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.0/tr/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.0/zh-CN/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.0/zh-Hant/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.1/Microsoft.Win32.TaskScheduler.dll",
+        "lib/netstandard2.1/Microsoft.Win32.TaskScheduler.xml",
+        "lib/netstandard2.1/de/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.1/es/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.1/fr/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.1/it/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.1/ja/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.1/pl/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.1/ru/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.1/sv/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.1/tr/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.1/zh-CN/Microsoft.Win32.TaskScheduler.resources.dll",
+        "lib/netstandard2.1/zh-Hant/Microsoft.Win32.TaskScheduler.resources.dll",
+        "taskscheduler.2.12.2.nupkg.sha512",
+        "taskscheduler.nuspec",
+        "tsnew48.png"
+      ]
+    },
+    "TaskSchedulerEditor/2.12.2": {
+      "sha512": "77XclLGsJwhd7FoGgu2SAEgYXYxR0DkrCshpxKI9bnUBGLYognTn9C12QPMeQxh9UIpKUE6PBj2LxzBkrOtoLw==",
+      "type": "package",
+      "path": "taskschedulereditor/2.12.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "TaskEditor.md",
+        "lib/net45/Microsoft.Win32.TaskSchedulerEditor.dll",
+        "lib/net45/Microsoft.Win32.TaskSchedulerEditor.xml",
+        "lib/net45/de/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net45/es/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net45/fr/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net45/it/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net45/pl/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net45/ru/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net45/zh-CN/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net45/zh-Hant/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net48/Microsoft.Win32.TaskSchedulerEditor.dll",
+        "lib/net48/Microsoft.Win32.TaskSchedulerEditor.xml",
+        "lib/net48/de/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net48/es/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net48/fr/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net48/it/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net48/pl/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net48/ru/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net48/zh-CN/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net48/zh-Hant/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net6.0-windows7.0/Microsoft.Win32.TaskSchedulerEditor.dll",
+        "lib/net6.0-windows7.0/Microsoft.Win32.TaskSchedulerEditor.xml",
+        "lib/net6.0-windows7.0/de/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net6.0-windows7.0/es/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net6.0-windows7.0/fr/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net6.0-windows7.0/it/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net6.0-windows7.0/pl/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net6.0-windows7.0/ru/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net6.0-windows7.0/zh-CN/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net6.0-windows7.0/zh-Hant/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net7.0-windows7.0/Microsoft.Win32.TaskSchedulerEditor.dll",
+        "lib/net7.0-windows7.0/Microsoft.Win32.TaskSchedulerEditor.xml",
+        "lib/net7.0-windows7.0/de/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net7.0-windows7.0/es/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net7.0-windows7.0/fr/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net7.0-windows7.0/it/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net7.0-windows7.0/pl/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net7.0-windows7.0/ru/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net7.0-windows7.0/zh-CN/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net7.0-windows7.0/zh-Hant/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net8.0-windows7.0/Microsoft.Win32.TaskSchedulerEditor.dll",
+        "lib/net8.0-windows7.0/Microsoft.Win32.TaskSchedulerEditor.xml",
+        "lib/net8.0-windows7.0/de/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net8.0-windows7.0/es/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net8.0-windows7.0/fr/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net8.0-windows7.0/it/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net8.0-windows7.0/pl/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net8.0-windows7.0/ru/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net8.0-windows7.0/zh-CN/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net8.0-windows7.0/zh-Hant/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net9.0-windows7.0/Microsoft.Win32.TaskSchedulerEditor.dll",
+        "lib/net9.0-windows7.0/Microsoft.Win32.TaskSchedulerEditor.xml",
+        "lib/net9.0-windows7.0/de/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net9.0-windows7.0/es/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net9.0-windows7.0/fr/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net9.0-windows7.0/it/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net9.0-windows7.0/pl/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net9.0-windows7.0/ru/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net9.0-windows7.0/zh-CN/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/net9.0-windows7.0/zh-Hant/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/netcoreapp3.1/Microsoft.Win32.TaskSchedulerEditor.dll",
+        "lib/netcoreapp3.1/Microsoft.Win32.TaskSchedulerEditor.xml",
+        "lib/netcoreapp3.1/de/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/netcoreapp3.1/es/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/netcoreapp3.1/fr/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/netcoreapp3.1/it/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/netcoreapp3.1/pl/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/netcoreapp3.1/ru/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/netcoreapp3.1/zh-CN/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "lib/netcoreapp3.1/zh-Hant/Microsoft.Win32.TaskSchedulerEditor.resources.dll",
+        "taskschedulereditor.2.12.2.nupkg.sha512",
+        "taskschedulereditor.nuspec",
+        "tsnew48.png"
+      ]
+    },
+    "TimeSpan2/2.4.3": {
+      "sha512": "KRcICqE77lSHi77oXptKhGiiQDzMyferaE7DPvFl4nlwvFhTml9tOisO/cG/912nmGIPJcaHQQKtfzas2nkOwg==",
+      "type": "package",
+      "path": "timespan2/2.4.3",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net20/TimeSpan2.dll",
+        "lib/net20/TimeSpan2.xml",
+        "lib/net35/TimeSpan2.dll",
+        "lib/net35/TimeSpan2.xml",
+        "lib/net462/TimeSpan2.dll",
+        "lib/net462/TimeSpan2.xml",
+        "lib/net48/TimeSpan2.dll",
+        "lib/net48/TimeSpan2.xml",
+        "lib/net6.0-windows7.0/TimeSpan2.dll",
+        "lib/net6.0-windows7.0/TimeSpan2.xml",
+        "lib/net7.0-windows7.0/TimeSpan2.dll",
+        "lib/net7.0-windows7.0/TimeSpan2.xml",
+        "stopwatch.png",
+        "timespan2.2.4.3.nupkg.sha512",
+        "timespan2.nuspec"
+      ]
+    },
+    "TimeSpan2.Core/2.4.3": {
+      "sha512": "CZKek+7SErrApgIbjW5nnB5Y5uznEoc9Z/DJRg9z3mPKh2GcxWyAjdLunol5m2Af0h+gJRt5rTS3VF1Z9NKpfw==",
+      "type": "package",
+      "path": "timespan2.core/2.4.3",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net20/TimeSpan2.Core.dll",
+        "lib/net20/TimeSpan2.Core.xml",
+        "lib/net20/ar/TimeSpan2.Core.resources.dll",
+        "lib/net20/da/TimeSpan2.Core.resources.dll",
+        "lib/net20/de/TimeSpan2.Core.resources.dll",
+        "lib/net20/es/TimeSpan2.Core.resources.dll",
+        "lib/net20/fr/TimeSpan2.Core.resources.dll",
+        "lib/net20/it/TimeSpan2.Core.resources.dll",
+        "lib/net20/ja/TimeSpan2.Core.resources.dll",
+        "lib/net20/ko/TimeSpan2.Core.resources.dll",
+        "lib/net20/nl/TimeSpan2.Core.resources.dll",
+        "lib/net20/pl/TimeSpan2.Core.resources.dll",
+        "lib/net20/pt/TimeSpan2.Core.resources.dll",
+        "lib/net20/ru/TimeSpan2.Core.resources.dll",
+        "lib/net20/se/TimeSpan2.Core.resources.dll",
+        "lib/net20/sv/TimeSpan2.Core.resources.dll",
+        "lib/net20/tr/TimeSpan2.Core.resources.dll",
+        "lib/net20/zh-CN/TimeSpan2.Core.resources.dll",
+        "lib/net20/zh-Hant/TimeSpan2.Core.resources.dll",
+        "lib/net35/TimeSpan2.Core.dll",
+        "lib/net35/TimeSpan2.Core.xml",
+        "lib/net35/ar/TimeSpan2.Core.resources.dll",
+        "lib/net35/da/TimeSpan2.Core.resources.dll",
+        "lib/net35/de/TimeSpan2.Core.resources.dll",
+        "lib/net35/es/TimeSpan2.Core.resources.dll",
+        "lib/net35/fr/TimeSpan2.Core.resources.dll",
+        "lib/net35/it/TimeSpan2.Core.resources.dll",
+        "lib/net35/ja/TimeSpan2.Core.resources.dll",
+        "lib/net35/ko/TimeSpan2.Core.resources.dll",
+        "lib/net35/nl/TimeSpan2.Core.resources.dll",
+        "lib/net35/pl/TimeSpan2.Core.resources.dll",
+        "lib/net35/pt/TimeSpan2.Core.resources.dll",
+        "lib/net35/ru/TimeSpan2.Core.resources.dll",
+        "lib/net35/se/TimeSpan2.Core.resources.dll",
+        "lib/net35/sv/TimeSpan2.Core.resources.dll",
+        "lib/net35/tr/TimeSpan2.Core.resources.dll",
+        "lib/net35/zh-CN/TimeSpan2.Core.resources.dll",
+        "lib/net35/zh-Hant/TimeSpan2.Core.resources.dll",
+        "lib/net462/TimeSpan2.Core.dll",
+        "lib/net462/TimeSpan2.Core.xml",
+        "lib/net462/ar/TimeSpan2.Core.resources.dll",
+        "lib/net462/da/TimeSpan2.Core.resources.dll",
+        "lib/net462/de/TimeSpan2.Core.resources.dll",
+        "lib/net462/es/TimeSpan2.Core.resources.dll",
+        "lib/net462/fr/TimeSpan2.Core.resources.dll",
+        "lib/net462/it/TimeSpan2.Core.resources.dll",
+        "lib/net462/ja/TimeSpan2.Core.resources.dll",
+        "lib/net462/ko/TimeSpan2.Core.resources.dll",
+        "lib/net462/nl/TimeSpan2.Core.resources.dll",
+        "lib/net462/pl/TimeSpan2.Core.resources.dll",
+        "lib/net462/pt/TimeSpan2.Core.resources.dll",
+        "lib/net462/ru/TimeSpan2.Core.resources.dll",
+        "lib/net462/se/TimeSpan2.Core.resources.dll",
+        "lib/net462/sv/TimeSpan2.Core.resources.dll",
+        "lib/net462/tr/TimeSpan2.Core.resources.dll",
+        "lib/net462/zh-CN/TimeSpan2.Core.resources.dll",
+        "lib/net462/zh-Hant/TimeSpan2.Core.resources.dll",
+        "lib/net48/TimeSpan2.Core.dll",
+        "lib/net48/TimeSpan2.Core.xml",
+        "lib/net48/ar/TimeSpan2.Core.resources.dll",
+        "lib/net48/da/TimeSpan2.Core.resources.dll",
+        "lib/net48/de/TimeSpan2.Core.resources.dll",
+        "lib/net48/es/TimeSpan2.Core.resources.dll",
+        "lib/net48/fr/TimeSpan2.Core.resources.dll",
+        "lib/net48/it/TimeSpan2.Core.resources.dll",
+        "lib/net48/ja/TimeSpan2.Core.resources.dll",
+        "lib/net48/ko/TimeSpan2.Core.resources.dll",
+        "lib/net48/nl/TimeSpan2.Core.resources.dll",
+        "lib/net48/pl/TimeSpan2.Core.resources.dll",
+        "lib/net48/pt/TimeSpan2.Core.resources.dll",
+        "lib/net48/ru/TimeSpan2.Core.resources.dll",
+        "lib/net48/se/TimeSpan2.Core.resources.dll",
+        "lib/net48/sv/TimeSpan2.Core.resources.dll",
+        "lib/net48/tr/TimeSpan2.Core.resources.dll",
+        "lib/net48/zh-CN/TimeSpan2.Core.resources.dll",
+        "lib/net48/zh-Hant/TimeSpan2.Core.resources.dll",
+        "lib/net6.0/TimeSpan2.Core.dll",
+        "lib/net6.0/TimeSpan2.Core.xml",
+        "lib/net6.0/ar/TimeSpan2.Core.resources.dll",
+        "lib/net6.0/da/TimeSpan2.Core.resources.dll",
+        "lib/net6.0/de/TimeSpan2.Core.resources.dll",
+        "lib/net6.0/es/TimeSpan2.Core.resources.dll",
+        "lib/net6.0/fr/TimeSpan2.Core.resources.dll",
+        "lib/net6.0/it/TimeSpan2.Core.resources.dll",
+        "lib/net6.0/ja/TimeSpan2.Core.resources.dll",
+        "lib/net6.0/ko/TimeSpan2.Core.resources.dll",
+        "lib/net6.0/nl/TimeSpan2.Core.resources.dll",
+        "lib/net6.0/pl/TimeSpan2.Core.resources.dll",
+        "lib/net6.0/pt/TimeSpan2.Core.resources.dll",
+        "lib/net6.0/ru/TimeSpan2.Core.resources.dll",
+        "lib/net6.0/se/TimeSpan2.Core.resources.dll",
+        "lib/net6.0/sv/TimeSpan2.Core.resources.dll",
+        "lib/net6.0/tr/TimeSpan2.Core.resources.dll",
+        "lib/net6.0/zh-CN/TimeSpan2.Core.resources.dll",
+        "lib/net6.0/zh-Hant/TimeSpan2.Core.resources.dll",
+        "lib/net7.0/TimeSpan2.Core.dll",
+        "lib/net7.0/TimeSpan2.Core.xml",
+        "lib/net7.0/ar/TimeSpan2.Core.resources.dll",
+        "lib/net7.0/da/TimeSpan2.Core.resources.dll",
+        "lib/net7.0/de/TimeSpan2.Core.resources.dll",
+        "lib/net7.0/es/TimeSpan2.Core.resources.dll",
+        "lib/net7.0/fr/TimeSpan2.Core.resources.dll",
+        "lib/net7.0/it/TimeSpan2.Core.resources.dll",
+        "lib/net7.0/ja/TimeSpan2.Core.resources.dll",
+        "lib/net7.0/ko/TimeSpan2.Core.resources.dll",
+        "lib/net7.0/nl/TimeSpan2.Core.resources.dll",
+        "lib/net7.0/pl/TimeSpan2.Core.resources.dll",
+        "lib/net7.0/pt/TimeSpan2.Core.resources.dll",
+        "lib/net7.0/ru/TimeSpan2.Core.resources.dll",
+        "lib/net7.0/se/TimeSpan2.Core.resources.dll",
+        "lib/net7.0/sv/TimeSpan2.Core.resources.dll",
+        "lib/net7.0/tr/TimeSpan2.Core.resources.dll",
+        "lib/net7.0/zh-CN/TimeSpan2.Core.resources.dll",
+        "lib/net7.0/zh-Hant/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.0/TimeSpan2.Core.dll",
+        "lib/netstandard2.0/TimeSpan2.Core.xml",
+        "lib/netstandard2.0/ar/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.0/da/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.0/de/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.0/es/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.0/fr/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.0/it/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.0/ja/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.0/ko/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.0/nl/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.0/pl/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.0/pt/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.0/ru/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.0/se/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.0/sv/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.0/tr/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.0/zh-CN/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.0/zh-Hant/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.1/TimeSpan2.Core.dll",
+        "lib/netstandard2.1/TimeSpan2.Core.xml",
+        "lib/netstandard2.1/ar/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.1/da/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.1/de/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.1/es/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.1/fr/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.1/it/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.1/ja/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.1/ko/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.1/nl/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.1/pl/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.1/pt/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.1/ru/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.1/se/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.1/sv/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.1/tr/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.1/zh-CN/TimeSpan2.Core.resources.dll",
+        "lib/netstandard2.1/zh-Hant/TimeSpan2.Core.resources.dll",
+        "stopwatch.png",
+        "timespan2.core.2.4.3.nupkg.sha512",
+        "timespan2.core.nuspec"
+      ]
+    },
+    "Tulpep.ActiveDirectoryObjectPicker/3.0.11": {
+      "sha512": "Y4/Og+3Q2cdUOSOX0IO3krRXrq6DzYy9m56CpqutJ7TK8NWgwDKscINesbOxzcJlWr6VCmDzV/DkDu6NAdwJvA==",
+      "type": "package",
+      "path": "tulpep.activedirectoryobjectpicker/3.0.11",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net20/ActiveDirectoryObjectPicker.dll",
+        "lib/net20/ActiveDirectoryObjectPicker.xml",
+        "lib/net35/ActiveDirectoryObjectPicker.dll",
+        "lib/net35/ActiveDirectoryObjectPicker.xml",
+        "lib/net40/ActiveDirectoryObjectPicker.dll",
+        "lib/net40/ActiveDirectoryObjectPicker.xml",
+        "lib/net45/ActiveDirectoryObjectPicker.dll",
+        "lib/net45/ActiveDirectoryObjectPicker.xml",
+        "lib/net452/ActiveDirectoryObjectPicker.dll",
+        "lib/net452/ActiveDirectoryObjectPicker.xml",
+        "lib/net462/ActiveDirectoryObjectPicker.dll",
+        "lib/net462/ActiveDirectoryObjectPicker.xml",
+        "lib/net472/ActiveDirectoryObjectPicker.dll",
+        "lib/net472/ActiveDirectoryObjectPicker.xml",
+        "lib/net48/ActiveDirectoryObjectPicker.dll",
+        "lib/net48/ActiveDirectoryObjectPicker.xml",
+        "lib/net5.0-windows7.0/ActiveDirectoryObjectPicker.dll",
+        "lib/net5.0-windows7.0/ActiveDirectoryObjectPicker.xml",
+        "lib/net6.0-windows7.0/ActiveDirectoryObjectPicker.dll",
+        "lib/net6.0-windows7.0/ActiveDirectoryObjectPicker.xml",
+        "lib/netcoreapp3.0/ActiveDirectoryObjectPicker.dll",
+        "lib/netcoreapp3.0/ActiveDirectoryObjectPicker.xml",
+        "lib/netcoreapp3.1/ActiveDirectoryObjectPicker.dll",
+        "lib/netcoreapp3.1/ActiveDirectoryObjectPicker.xml",
+        "tulpep.activedirectoryobjectpicker.3.0.11.nupkg.sha512",
+        "tulpep.activedirectoryobjectpicker.nuspec"
+      ]
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0-windows7.0": [
+      "Cassia >= 2.0.0.60",
+      "Microsoft.NET.ILLink.Tasks >= 8.0.22",
+      "Niknak.Services.TaskScheduler.UI >= 1.0.2.6",
+      "System.Diagnostics.PerformanceCounter >= 8.0.0",
+      "System.DirectoryServices >= 8.0.0",
+      "System.Management >= 8.0.0",
+      "System.ServiceProcess.ServiceController >= 10.0.5",
+      "TaskScheduler >= 2.12.2",
+      "TaskSchedulerEditor >= 2.12.2"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\jcleber\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\DerrubaProcessos\\DerrubaProcessos.csproj",
+      "projectName": "DerrubaProcessos",
+      "projectPath": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\DerrubaProcessos\\DerrubaProcessos.csproj",
+      "packagesPath": "C:\\Users\\jcleber\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\DerrubaProcessos\\obj\\publish\\win-x64\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\jcleber\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0-windows"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net8.0-windows7.0": {
+        "targetAlias": "net8.0-windows",
+        "dependencies": {
+          "Cassia": {
+            "target": "Package",
+            "version": "[2.0.0.60, )"
+          },
+          "Microsoft.NET.ILLink.Tasks": {
+            "suppressParent": "All",
+            "target": "Package",
+            "version": "[8.0.22, )",
+            "autoReferenced": true
+          },
+          "Niknak.Services.TaskScheduler.UI": {
+            "target": "Package",
+            "version": "[1.0.2.6, )"
+          },
+          "System.Diagnostics.PerformanceCounter": {
+            "target": "Package",
+            "version": "[8.0.0, )"
+          },
+          "System.DirectoryServices": {
+            "target": "Package",
+            "version": "[8.0.0, )"
+          },
+          "System.Management": {
+            "target": "Package",
+            "version": "[8.0.0, )"
+          },
+          "System.ServiceProcess.ServiceController": {
+            "target": "Package",
+            "version": "[10.0.5, )"
+          },
+          "TaskScheduler": {
+            "target": "Package",
+            "version": "[2.12.2, )"
+          },
+          "TaskSchedulerEditor": {
+            "target": "Package",
+            "version": "[2.12.2, )"
+          }
+        },
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          },
+          "Microsoft.WindowsDesktop.App.WindowsForms": {
+            "privateAssets": "none"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+      }
+    },
+    "runtimes": {
+      "win-x64": {
+        "#import": []
+      }
+    }
+  },
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "O pacote 'Cassia 2.0.0.60' foi restaurado usando '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' em vez da estrutura de destino do projeto 'net8.0-windows7.0'. Esse pacote pode não ser totalmente compatível com o seu projeto.",
+      "libraryId": "Cassia",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "O pacote 'Newtonsoft.Json 7.0.1' foi restaurado usando '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' em vez da estrutura de destino do projeto 'net8.0-windows7.0'. Esse pacote pode não ser totalmente compatível com o seu projeto.",
+      "libraryId": "Newtonsoft.Json",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "O pacote 'Niknak.Services.ServiceCore 1.4.2' foi restaurado usando '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' em vez da estrutura de destino do projeto 'net8.0-windows7.0'. Esse pacote pode não ser totalmente compatível com o seu projeto.",
+      "libraryId": "Niknak.Services.ServiceCore",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "O pacote 'Niknak.Services.TaskScheduler 1.0.2.2' foi restaurado usando '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' em vez da estrutura de destino do projeto 'net8.0-windows7.0'. Esse pacote pode não ser totalmente compatível com o seu projeto.",
+      "libraryId": "Niknak.Services.TaskScheduler",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "O pacote 'Niknak.Services.TaskScheduler.UI 1.0.2.6' foi restaurado usando '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' em vez da estrutura de destino do projeto 'net8.0-windows7.0'. Esse pacote pode não ser totalmente compatível com o seu projeto.",
+      "libraryId": "Niknak.Services.TaskScheduler.UI",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    }
+  ]
+}

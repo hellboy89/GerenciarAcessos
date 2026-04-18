@@ -1,0 +1,536 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "DerrubaProcessos/1.0.0": {
+        "dependencies": {
+          "Cassia": "2.0.0.60",
+          "Niknak.Services.TaskScheduler.UI": "1.0.2.6",
+          "System.Diagnostics.PerformanceCounter": "8.0.0",
+          "System.DirectoryServices": "8.0.0",
+          "System.Management": "8.0.0",
+          "System.ServiceProcess.ServiceController": "10.0.5",
+          "TaskScheduler": "2.12.2",
+          "TaskSchedulerEditor": "2.12.2"
+        },
+        "runtime": {
+          "DerrubaProcessos.dll": {}
+        }
+      },
+      "AeroWizard/2.3.1": {
+        "runtime": {
+          "lib/net6.0-windows7.0/AeroWizard.dll": {
+            "assemblyVersion": "2.3.1.0",
+            "fileVersion": "2.3.1.0"
+          }
+        },
+        "resources": {
+          "lib/net6.0-windows7.0/de/AeroWizard.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net6.0-windows7.0/es/AeroWizard.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net6.0-windows7.0/fr/AeroWizard.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net6.0-windows7.0/it/AeroWizard.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net6.0-windows7.0/pl/AeroWizard.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net6.0-windows7.0/ru/AeroWizard.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net6.0-windows7.0/zh-CN/AeroWizard.resources.dll": {
+            "locale": "zh-CN"
+          },
+          "lib/net6.0-windows7.0/zh-Hant/AeroWizard.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Cassia/2.0.0.60": {
+        "runtime": {
+          "lib/2.0/Cassia.dll": {
+            "assemblyVersion": "2.0.0.60",
+            "fileVersion": "2.0.0.60"
+          }
+        }
+      },
+      "GroupControls/1.9.0": {
+        "runtime": {
+          "lib/net6.0-windows7.0/GroupControls.dll": {
+            "assemblyVersion": "1.9.0.0",
+            "fileVersion": "1.9.0.0"
+          }
+        }
+      },
+      "Microsoft.Win32.Registry/5.0.0": {
+        "dependencies": {
+          "System.Security.AccessControl": "6.0.1",
+          "System.Security.Principal.Windows": "5.0.0"
+        }
+      },
+      "Newtonsoft.Json/7.0.1": {
+        "runtime": {
+          "lib/net45/Newtonsoft.Json.dll": {
+            "assemblyVersion": "7.0.0.0",
+            "fileVersion": "7.0.1.18622"
+          }
+        }
+      },
+      "Niknak.Services.ServiceCore/1.4.2": {
+        "runtime": {
+          "lib/net45/Niknak.Services.ServiceCore.dll": {
+            "assemblyVersion": "1.4.2.0",
+            "fileVersion": "1.4.2.0"
+          }
+        }
+      },
+      "Niknak.Services.TaskScheduler/1.0.2.2": {
+        "dependencies": {
+          "Newtonsoft.Json": "7.0.1",
+          "Niknak.Services.ServiceCore": "1.4.2"
+        },
+        "runtime": {
+          "lib/net45/Niknak.Services.TaskScheduler.dll": {
+            "assemblyVersion": "1.0.2.2",
+            "fileVersion": "1.0.2.2"
+          }
+        }
+      },
+      "Niknak.Services.TaskScheduler.UI/1.0.2.6": {
+        "dependencies": {
+          "Newtonsoft.Json": "7.0.1",
+          "Niknak.Services.ServiceCore": "1.4.2",
+          "Niknak.Services.TaskScheduler": "1.0.2.2"
+        },
+        "runtime": {
+          "lib/net45/Niknak.Services.TaskScheduler.UI.dll": {
+            "assemblyVersion": "1.0.2.6",
+            "fileVersion": "1.0.2.6"
+          }
+        }
+      },
+      "System.CodeDom/8.0.0": {},
+      "System.Configuration.ConfigurationManager/8.0.0": {
+        "dependencies": {
+          "System.Diagnostics.EventLog": "10.0.5",
+          "System.Security.Cryptography.ProtectedData": "8.0.0"
+        }
+      },
+      "System.Diagnostics.EventLog/10.0.5": {
+        "runtime": {
+          "lib/net8.0/System.Diagnostics.EventLog.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.526.15411"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.Diagnostics.EventLog.Messages.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win/lib/net8.0/System.Diagnostics.EventLog.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.526.15411"
+          }
+        }
+      },
+      "System.Diagnostics.PerformanceCounter/8.0.0": {
+        "dependencies": {
+          "System.Configuration.ConfigurationManager": "8.0.0"
+        }
+      },
+      "System.DirectoryServices/8.0.0": {},
+      "System.Management/8.0.0": {
+        "dependencies": {
+          "System.CodeDom": "8.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/System.Management.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.Management.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        }
+      },
+      "System.Security.AccessControl/6.0.1": {},
+      "System.Security.Cryptography.ProtectedData/8.0.0": {},
+      "System.Security.Principal.Windows/5.0.0": {},
+      "System.ServiceProcess.ServiceController/10.0.5": {
+        "dependencies": {
+          "System.Diagnostics.EventLog": "10.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/System.ServiceProcess.ServiceController.dll": {
+            "assemblyVersion": "10.0.0.5",
+            "fileVersion": "10.0.526.15411"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.ServiceProcess.ServiceController.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "10.0.0.5",
+            "fileVersion": "10.0.526.15411"
+          }
+        }
+      },
+      "TaskScheduler/2.12.2": {
+        "dependencies": {
+          "Microsoft.Win32.Registry": "5.0.0",
+          "System.Diagnostics.EventLog": "10.0.5",
+          "System.Security.AccessControl": "6.0.1"
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/Microsoft.Win32.TaskScheduler.dll": {
+            "assemblyVersion": "2.12.2.0",
+            "fileVersion": "2.12.2.0"
+          }
+        },
+        "resources": {
+          "lib/net8.0-windows7.0/de/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net8.0-windows7.0/es/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net8.0-windows7.0/fr/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net8.0-windows7.0/it/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net8.0-windows7.0/ja/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net8.0-windows7.0/pl/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net8.0-windows7.0/ru/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net8.0-windows7.0/sv/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "sv"
+          },
+          "lib/net8.0-windows7.0/tr/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net8.0-windows7.0/zh-CN/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "zh-CN"
+          },
+          "lib/net8.0-windows7.0/zh-Hant/Microsoft.Win32.TaskScheduler.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "TaskSchedulerEditor/2.12.2": {
+        "dependencies": {
+          "AeroWizard": "2.3.1",
+          "GroupControls": "1.9.0",
+          "TaskScheduler": "2.12.2",
+          "TimeSpan2": "2.4.3",
+          "Tulpep.ActiveDirectoryObjectPicker": "3.0.11"
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/Microsoft.Win32.TaskSchedulerEditor.dll": {
+            "assemblyVersion": "2.12.2.0",
+            "fileVersion": "2.12.2.0"
+          }
+        },
+        "resources": {
+          "lib/net8.0-windows7.0/de/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net8.0-windows7.0/es/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net8.0-windows7.0/fr/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net8.0-windows7.0/it/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net8.0-windows7.0/pl/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net8.0-windows7.0/ru/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net8.0-windows7.0/zh-CN/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "zh-CN"
+          },
+          "lib/net8.0-windows7.0/zh-Hant/Microsoft.Win32.TaskSchedulerEditor.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "TimeSpan2/2.4.3": {
+        "dependencies": {
+          "TimeSpan2.Core": "2.4.3"
+        },
+        "runtime": {
+          "lib/net7.0-windows7.0/TimeSpan2.dll": {
+            "assemblyVersion": "2.4.3.0",
+            "fileVersion": "2.4.3.0"
+          }
+        }
+      },
+      "TimeSpan2.Core/2.4.3": {
+        "runtime": {
+          "lib/net7.0/TimeSpan2.Core.dll": {
+            "assemblyVersion": "2.4.3.0",
+            "fileVersion": "2.4.3.0"
+          }
+        },
+        "resources": {
+          "lib/net7.0/ar/TimeSpan2.Core.resources.dll": {
+            "locale": "ar"
+          },
+          "lib/net7.0/da/TimeSpan2.Core.resources.dll": {
+            "locale": "da"
+          },
+          "lib/net7.0/de/TimeSpan2.Core.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net7.0/es/TimeSpan2.Core.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net7.0/fr/TimeSpan2.Core.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net7.0/it/TimeSpan2.Core.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net7.0/ja/TimeSpan2.Core.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net7.0/ko/TimeSpan2.Core.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net7.0/nl/TimeSpan2.Core.resources.dll": {
+            "locale": "nl"
+          },
+          "lib/net7.0/pl/TimeSpan2.Core.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net7.0/pt/TimeSpan2.Core.resources.dll": {
+            "locale": "pt"
+          },
+          "lib/net7.0/ru/TimeSpan2.Core.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net7.0/se/TimeSpan2.Core.resources.dll": {
+            "locale": "se"
+          },
+          "lib/net7.0/sv/TimeSpan2.Core.resources.dll": {
+            "locale": "sv"
+          },
+          "lib/net7.0/tr/TimeSpan2.Core.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net7.0/zh-CN/TimeSpan2.Core.resources.dll": {
+            "locale": "zh-CN"
+          },
+          "lib/net7.0/zh-Hant/TimeSpan2.Core.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Tulpep.ActiveDirectoryObjectPicker/3.0.11": {
+        "runtime": {
+          "lib/net6.0-windows7.0/ActiveDirectoryObjectPicker.dll": {
+            "assemblyVersion": "3.0.11.0",
+            "fileVersion": "3.0.11.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DerrubaProcessos/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AeroWizard/2.3.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-z0UBaPIvYdJPzEzk08tmUBWIfgnB2ehQXolqH7OmGl5UR3qCe06uGPuIo666Pamomzmqmh32CZSBbkpNE3DvUQ==",
+      "path": "aerowizard/2.3.1",
+      "hashPath": "aerowizard.2.3.1.nupkg.sha512"
+    },
+    "Cassia/2.0.0.60": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kbUg8zICKQ0ZQOx2pvqyQiKJV4g7GaRsswSuPzecnuElErQ/TE9EKk1NYPrWCBH5VdMvAXvao2ngRZM7cQ4sgw==",
+      "path": "cassia/2.0.0.60",
+      "hashPath": "cassia.2.0.0.60.nupkg.sha512"
+    },
+    "GroupControls/1.9.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8a8+Vlh0d3lTIvTtYQxS1gy4/gkOnAXW8s93qt08Z1k0mXF+hDatOsfgtxiyhR7JG9xmtZUy2r7M8rrEZf0imA==",
+      "path": "groupcontrols/1.9.0",
+      "hashPath": "groupcontrols.1.9.0.nupkg.sha512"
+    },
+    "Microsoft.Win32.Registry/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dDoKi0PnDz31yAyETfRntsLArTlVAVzUzCIvvEDsDsucrl33Dl8pIJG06ePTJTI3tGpeyHS9Cq7Foc/s4EeKcg==",
+      "path": "microsoft.win32.registry/5.0.0",
+      "hashPath": "microsoft.win32.registry.5.0.0.nupkg.sha512"
+    },
+    "Newtonsoft.Json/7.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-q3V4KLetMLnt1gpAVWgtXnHjKs0UG/RalBc29u2ZKxd5t5Ze4JBL5WiiYIklJyK/5CRiIiNwigVQUo0FgbsuWA==",
+      "path": "newtonsoft.json/7.0.1",
+      "hashPath": "newtonsoft.json.7.0.1.nupkg.sha512"
+    },
+    "Niknak.Services.ServiceCore/1.4.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ad/dg8SRU/HZW2QEWw4PPQaEkTWbhqGiaJIHM6ql2xBJ+MAEdm47P/ehd1LnTVQbpR8sddZbqSnyxfh3nAGDgw==",
+      "path": "niknak.services.servicecore/1.4.2",
+      "hashPath": "niknak.services.servicecore.1.4.2.nupkg.sha512"
+    },
+    "Niknak.Services.TaskScheduler/1.0.2.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-UoMPEizdZU9dn26fx1JmIhFwqBEB4nmF/OREJi7jtG/Q24dP9Eww24KRJvL51zrMpVrWzKk4VPULqegrJegepQ==",
+      "path": "niknak.services.taskscheduler/1.0.2.2",
+      "hashPath": "niknak.services.taskscheduler.1.0.2.2.nupkg.sha512"
+    },
+    "Niknak.Services.TaskScheduler.UI/1.0.2.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PunRet/9sr8Kc8rnk9LAWXs3QjpguiT4HZcwpwNpyYwjJJjmriQ4uOsYTH3gUjU2ck25Ev0wn62XjyiSLoeXOA==",
+      "path": "niknak.services.taskscheduler.ui/1.0.2.6",
+      "hashPath": "niknak.services.taskscheduler.ui.1.0.2.6.nupkg.sha512"
+    },
+    "System.CodeDom/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-WTlRjL6KWIMr/pAaq3rYqh0TJlzpouaQ/W1eelssHgtlwHAH25jXTkUphTYx9HaIIf7XA6qs/0+YhtLEQRkJ+Q==",
+      "path": "system.codedom/8.0.0",
+      "hashPath": "system.codedom.8.0.0.nupkg.sha512"
+    },
+    "System.Configuration.ConfigurationManager/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JlYi9XVvIREURRUlGMr1F6vOFLk7YSY4p1vHo4kX3tQ0AGrjqlRWHDi66ImHhy6qwXBG3BJ6Y1QlYQ+Qz6Xgww==",
+      "path": "system.configuration.configurationmanager/8.0.0",
+      "hashPath": "system.configuration.configurationmanager.8.0.0.nupkg.sha512"
+    },
+    "System.Diagnostics.EventLog/10.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wugvy+pBVzjQEnRs9wMTWwoaeNFX3hsaHeVHFDIvJSWXp7wfmNWu3mxAwBIE6pyW+g6+rHa1Of5fTzb0QVqUTA==",
+      "path": "system.diagnostics.eventlog/10.0.5",
+      "hashPath": "system.diagnostics.eventlog.10.0.5.nupkg.sha512"
+    },
+    "System.Diagnostics.PerformanceCounter/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lX6DXxtJqVGWw7N/QmVoiCyVQ+Q/Xp+jVXPr3gLK1jJExSn1qmAjJQeb8gnOYeeBTG3E3PmG1nu92eYj/TEjpg==",
+      "path": "system.diagnostics.performancecounter/8.0.0",
+      "hashPath": "system.diagnostics.performancecounter.8.0.0.nupkg.sha512"
+    },
+    "System.DirectoryServices/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7nit//efUTy1OsAKco2f02PMrwsR2S234N0dVVp84udC77YcvpOQDz5znAWMtgMWBzY1aRJvUW61jo/7vQRfXg==",
+      "path": "system.directoryservices/8.0.0",
+      "hashPath": "system.directoryservices.8.0.0.nupkg.sha512"
+    },
+    "System.Management/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jrK22i5LRzxZCfGb+tGmke2VH7oE0DvcDlJ1HAKYU8cPmD8XnpUT0bYn2Gy98GEhGjtfbR/sxKTVb+dE770pfA==",
+      "path": "system.management/8.0.0",
+      "hashPath": "system.management.8.0.0.nupkg.sha512"
+    },
+    "System.Security.AccessControl/6.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-IQ4NXP/B3Ayzvw0rDQzVTYsCKyy0Jp9KI6aYcK7UnGVlR9+Awz++TIPCQtPYfLJfOpm8ajowMR09V7quD3sEHw==",
+      "path": "system.security.accesscontrol/6.0.1",
+      "hashPath": "system.security.accesscontrol.6.0.1.nupkg.sha512"
+    },
+    "System.Security.Cryptography.ProtectedData/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+TUFINV2q2ifyXauQXRwy4CiBhqvDEDZeVJU7qfxya4aRYOKzVBpN+4acx25VcPB9ywUN6C0n8drWl110PhZEg==",
+      "path": "system.security.cryptography.protecteddata/8.0.0",
+      "hashPath": "system.security.cryptography.protecteddata.8.0.0.nupkg.sha512"
+    },
+    "System.Security.Principal.Windows/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-t0MGLukB5WAVU9bO3MGzvlGnyJPgUlcwerXn1kzBRjwLKixT96XV0Uza41W49gVd8zEMFu9vQEFlv0IOrytICA==",
+      "path": "system.security.principal.windows/5.0.0",
+      "hashPath": "system.security.principal.windows.5.0.0.nupkg.sha512"
+    },
+    "System.ServiceProcess.ServiceController/10.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-L7pataU51CVJkdfIxpH6wY1buML9zsi9ZVWYaCOLM1AMpd4wQ0StzbOb8OGZAfwCyK/oyKEYcCZrWAi4GgP3lg==",
+      "path": "system.serviceprocess.servicecontroller/10.0.5",
+      "hashPath": "system.serviceprocess.servicecontroller.10.0.5.nupkg.sha512"
+    },
+    "TaskScheduler/2.12.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-glpAb3VrwfdAofp6PIyAzL0ZeTV7XUJ8muu0oZoTeyU5jtk2sMJ6QAMRRuFbovcaj+SBJiEUGklxIWOqQoxshA==",
+      "path": "taskscheduler/2.12.2",
+      "hashPath": "taskscheduler.2.12.2.nupkg.sha512"
+    },
+    "TaskSchedulerEditor/2.12.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-77XclLGsJwhd7FoGgu2SAEgYXYxR0DkrCshpxKI9bnUBGLYognTn9C12QPMeQxh9UIpKUE6PBj2LxzBkrOtoLw==",
+      "path": "taskschedulereditor/2.12.2",
+      "hashPath": "taskschedulereditor.2.12.2.nupkg.sha512"
+    },
+    "TimeSpan2/2.4.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KRcICqE77lSHi77oXptKhGiiQDzMyferaE7DPvFl4nlwvFhTml9tOisO/cG/912nmGIPJcaHQQKtfzas2nkOwg==",
+      "path": "timespan2/2.4.3",
+      "hashPath": "timespan2.2.4.3.nupkg.sha512"
+    },
+    "TimeSpan2.Core/2.4.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CZKek+7SErrApgIbjW5nnB5Y5uznEoc9Z/DJRg9z3mPKh2GcxWyAjdLunol5m2Af0h+gJRt5rTS3VF1Z9NKpfw==",
+      "path": "timespan2.core/2.4.3",
+      "hashPath": "timespan2.core.2.4.3.nupkg.sha512"
+    },
+    "Tulpep.ActiveDirectoryObjectPicker/3.0.11": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Y4/Og+3Q2cdUOSOX0IO3krRXrq6DzYy9m56CpqutJ7TK8NWgwDKscINesbOxzcJlWr6VCmDzV/DkDu6NAdwJvA==",
+      "path": "tulpep.activedirectoryobjectpicker/3.0.11",
+      "hashPath": "tulpep.activedirectoryobjectpicker.3.0.11.nupkg.sha512"
+    }
+  }
+}

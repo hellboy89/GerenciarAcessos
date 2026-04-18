@@ -1,0 +1,93 @@
+{
+  "version": 2,
+  "dgSpecHash": "UDxsVf5+42I=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\DerrubaProcessos\\DerrubaProcessos.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\jcleber\\.nuget\\packages\\aerowizard\\2.3.1\\aerowizard.2.3.1.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\cassia\\2.0.0.60\\cassia.2.0.0.60.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\groupcontrols\\1.9.0\\groupcontrols.1.9.0.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\microsoft.win32.registry\\5.0.0\\microsoft.win32.registry.5.0.0.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\newtonsoft.json\\7.0.1\\newtonsoft.json.7.0.1.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\niknak.services.servicecore\\1.4.2\\niknak.services.servicecore.1.4.2.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\niknak.services.taskscheduler\\1.0.2.2\\niknak.services.taskscheduler.1.0.2.2.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\niknak.services.taskscheduler.ui\\1.0.2.6\\niknak.services.taskscheduler.ui.1.0.2.6.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\system.codedom\\8.0.0\\system.codedom.8.0.0.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\system.configuration.configurationmanager\\8.0.0\\system.configuration.configurationmanager.8.0.0.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\system.diagnostics.eventlog\\10.0.5\\system.diagnostics.eventlog.10.0.5.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\system.diagnostics.performancecounter\\8.0.0\\system.diagnostics.performancecounter.8.0.0.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\system.directoryservices\\8.0.0\\system.directoryservices.8.0.0.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\system.management\\8.0.0\\system.management.8.0.0.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\system.security.accesscontrol\\6.0.1\\system.security.accesscontrol.6.0.1.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\system.security.cryptography.protecteddata\\8.0.0\\system.security.cryptography.protecteddata.8.0.0.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\system.security.principal.windows\\5.0.0\\system.security.principal.windows.5.0.0.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\system.serviceprocess.servicecontroller\\10.0.5\\system.serviceprocess.servicecontroller.10.0.5.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\taskscheduler\\2.12.2\\taskscheduler.2.12.2.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\taskschedulereditor\\2.12.2\\taskschedulereditor.2.12.2.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\timespan2\\2.4.3\\timespan2.2.4.3.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\timespan2.core\\2.4.3\\timespan2.core.2.4.3.nupkg.sha512",
+    "C:\\Users\\jcleber\\.nuget\\packages\\tulpep.activedirectoryobjectpicker\\3.0.11\\tulpep.activedirectoryobjectpicker.3.0.11.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "O pacote 'Cassia 2.0.0.60' foi restaurado usando '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' em vez da estrutura de destino do projeto 'net8.0-windows7.0'. Esse pacote pode não ser totalmente compatível com o seu projeto.",
+      "projectPath": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\DerrubaProcessos\\DerrubaProcessos.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\DerrubaProcessos\\DerrubaProcessos.csproj",
+      "libraryId": "Cassia",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "O pacote 'Newtonsoft.Json 7.0.1' foi restaurado usando '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' em vez da estrutura de destino do projeto 'net8.0-windows7.0'. Esse pacote pode não ser totalmente compatível com o seu projeto.",
+      "projectPath": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\DerrubaProcessos\\DerrubaProcessos.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\DerrubaProcessos\\DerrubaProcessos.csproj",
+      "libraryId": "Newtonsoft.Json",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "O pacote 'Niknak.Services.ServiceCore 1.4.2' foi restaurado usando '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' em vez da estrutura de destino do projeto 'net8.0-windows7.0'. Esse pacote pode não ser totalmente compatível com o seu projeto.",
+      "projectPath": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\DerrubaProcessos\\DerrubaProcessos.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\DerrubaProcessos\\DerrubaProcessos.csproj",
+      "libraryId": "Niknak.Services.ServiceCore",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "O pacote 'Niknak.Services.TaskScheduler 1.0.2.2' foi restaurado usando '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' em vez da estrutura de destino do projeto 'net8.0-windows7.0'. Esse pacote pode não ser totalmente compatível com o seu projeto.",
+      "projectPath": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\DerrubaProcessos\\DerrubaProcessos.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\DerrubaProcessos\\DerrubaProcessos.csproj",
+      "libraryId": "Niknak.Services.TaskScheduler",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "O pacote 'Niknak.Services.TaskScheduler.UI 1.0.2.6' foi restaurado usando '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' em vez da estrutura de destino do projeto 'net8.0-windows7.0'. Esse pacote pode não ser totalmente compatível com o seu projeto.",
+      "projectPath": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\DerrubaProcessos\\DerrubaProcessos.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\jcleber\\Downloads\\DerrubaProcessos\\DerrubaProcessos\\DerrubaProcessos.csproj",
+      "libraryId": "Niknak.Services.TaskScheduler.UI",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    }
+  ]
+}
